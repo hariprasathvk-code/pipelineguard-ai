@@ -1,0 +1,6 @@
+order_id,customer_id,customer_name,customer_age,product,category,quantity,unit_price,order_date,region
+500301,122,Customer_0122,39,Vacuum Cleaner,Home,7,272.77,2026-06-25,West
+500302,30,Customer_0030,32,Wheat Flour 5kg,Grocery,7,199.06,2026-05-05,Central
+500303,67,Customer_0067,49,Wheat Flour 5kg,Grocery,2,490.78,2026-04-18,East
+500304,142,Customer_0142,32,Cooking Oil 1L,Grocery,7,318.38,2026-05-14,East
+500305,23,Customer_0023,45,Cooking Oil 1L,Grocery,2,40.15,2026-07-07,North

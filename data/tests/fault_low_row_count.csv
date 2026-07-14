@@ -1,0 +1,4 @@
+order_id,customer_id,customer_age,product,category,quantity,unit_price,order_date,region
+500101,32,26,Action Figure,Toys,6,314.55,2026-05-12,North
+500102,84,46,Dumbbell Set,Sports,3,406.33,2026-04-13,South
+500103,100,25,Laptop,Electronics,1,211.77,2026-05-16,West

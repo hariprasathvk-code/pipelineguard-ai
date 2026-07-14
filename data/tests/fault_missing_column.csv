@@ -1,0 +1,6 @@
+order_id,customer_id,customer_age,product,quantity,unit_price,order_date,region
+500001,107,31,Jeans,1,493.09,2026-06-20,Central
+500002,74,51,Cookbook,1,141.14,2026-06-02,East
+500003,105,45,Sneakers,6,78.13,2026-04-22,Central
+500004,25,57,Cookbook,1,77.32,2026-07-01,North
+500005,55,35,Laptop,7,263.16,2026-05-09,East

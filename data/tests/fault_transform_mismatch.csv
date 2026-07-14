@@ -1,0 +1,6 @@
+order_id,customer_id,customer_age,product,category,quantity,unit_price,order_date,region,total_amount
+500201,8,23,Sugar 1kg,Grocery,6,76.71,2026-05-05,North,460.26
+500202,92,22,Puzzle Set,Toys,3,36.45,2026-07-01,West,109.35
+500203,124,80,Cookbook,Books,9,427.79,2026-05-26,North,4350.11
+500204,134,66,T-Shirt,Apparel,10,363.57,2026-05-25,North,3635.7
+500205,137,36,Blender,Home,7,249.19,2026-07-02,South,1744.33

@@ -1,0 +1,21 @@
+order_id,customer_id,customer_age,product,category,quantity,unit_price,order_date,region,expected_fault_rule,expected_fault_type,should_pass
+400001,38,41,Puzzle Set,Toys,,471.38,2026-07-04,South,1,null_check,False
+400002,70,60,Sugar 1kg,Grocery,1,expensive,2026-06-17,East,3,type_validation,False
+400003,27,66,Remote Car,Toys,6,486.82,11/07/2026,South,5,format_check,False
+400004,17,250,Cookbook,Books,2,487.96,2026-07-11,North,6,range_check,False
+400005,999999,70,Cooking Oil 1L,Grocery,7,280.31,2026-06-12,East,7,referential_integrity,False
+400006,149,24,Wheat Flour 5kg,Grocery,2,45.8,2026-06-21,North,,,True
+400006,147,63,Wheat Flour 5kg,Books,6,378.59,2026-07-03,West,9,duplicate_detection,False
+400008,142,78,Cap,Apparel,6,499.53,2023-01-01,South,12,freshness_check,False
+400009,113,79,Monitor,Electronics,3,323.33,2026-06-23,North,,,True
+400010,115,74,Blender,Home,7,473.7,2026-06-13,South,,,True
+400011,89,60,Tea 250g,Grocery,1,84.59,2026-06-29,West,,,True
+400012,116,79,Monitor,Electronics,5,346.97,2026-07-08,South,,,True
+400013,95,31,Dumbbell Set,Sports,3,291.78,2026-06-24,Central,,,True
+400014,104,29,Puzzle Set,Toys,5,41.26,2026-06-24,West,,,True
+400015,66,26,Wheat Flour 5kg,Grocery,3,404.66,2026-07-04,East,,,True
+400016,124,73,Wheat Flour 5kg,Grocery,5,156.05,2026-06-14,South,,,True
+400017,138,71,Fiction Novel,Books,7,20.73,2026-06-16,Central,,,True
+400018,140,54,Curtains,Home,2,46.01,2026-07-09,East,,,True
+400019,40,42,Curtains,Home,6,321.32,2026-07-08,East,,,True
+400020,13,75,Cookbook,Books,9,429.43,2026-06-27,South,,,True

@@ -1,0 +1,1001 @@
+order_id,customer_id,customer_age,product,category,quantity,unit_price,order_date,region
+100001,135,52,Cap,Apparel,2,279.25,2026-07-11,South
+100002,18,35,Monitor,Electronics,3,364.86,2026-05-12,West
+100003,17,56,Self-Help Guide,Books,10,118.96,2026-06-13,South
+100004,83,41,Laptop,Electronics,4,405.08,2026-05-23,Central
+100005,143,57,Cookbook,Books,3,259.95,2026-06-23,Central
+100006,28,28,Tea 250g,Grocery,6,220.37,2026-04-18,North
+100007,134,23,Children Story,Books,8,445.94,2026-06-28,South
+100008,71,37,Fiction Novel,Books,1,332.52,2026-05-26,West
+100009,15,64,Jeans,Apparel,8,134.92,2026-04-23,North
+100010,5,25,Children Story,Books,1,80.88,2026-06-20,Central
+100011,90,63,Cricket Bat,Sports,9,102.24,2026-06-08,South
+100012,49,79,Cap,Apparel,5,76.23,2026-05-03,East
+100013,35,35,Fiction Novel,Books,2,340.44,2026-06-26,Central
+100014,140,61,Smartphone,Electronics,8,103.89,2026-05-27,East
+100015,108,23,Children Story,Books,8,69.87,2026-07-09,East
+100016,13,43,Headphones,Electronics,10,246.85,2026-04-19,South
+100017,144,50,Table Lamp,Home,3,462.78,2026-06-13,East
+100018,23,57,Headphones,Electronics,9,74.47,2026-05-23,North
+100019,145,28,Football,Sports,6,466.85,2026-07-11,West
+100020,96,67,Football,Sports,9,59.03,2026-05-30,North
+100021,120,47,Cap,Apparel,3,267.73,2026-06-19,West
+100022,114,55,Board Game,Toys,3,190.22,2026-04-24,East
+100023,98,78,Biography,Books,9,229.68,2026-07-01,East
+100024,150,64,Cooking Oil 1L,Grocery,9,57.11,2026-06-20,Central
+100025,90,40,Fiction Novel,Books,2,413.21,2026-05-30,South
+100026,138,76,Cap,Apparel,6,145.94,2026-06-29,North
+100027,18,52,Building Blocks,Toys,1,32.42,2026-05-31,North
+100028,65,55,Tea 250g,Grocery,6,199.85,2026-07-07,West
+100029,76,64,Yoga Mat,Sports,9,426.31,2026-04-14,East
+100030,134,32,Headphones,Electronics,3,287.76,2026-06-25,South
+100031,8,18,Biography,Books,4,264.26,2026-06-16,Central
+100032,17,21,Laptop,Electronics,5,54.06,2026-04-27,Central
+100033,136,33,Running Shoes,Sports,10,402.0,2026-04-30,East
+100034,93,67,Dumbbell Set,Sports,8,270.35,2026-05-15,North
+100035,129,70,Jacket,Apparel,5,195.62,2026-04-15,West
+100036,10,26,Remote Car,Toys,5,211.36,2026-06-18,East
+100037,56,49,Remote Car,Toys,4,167.11,2026-06-11,East
+100038,36,36,T-Shirt,Apparel,8,458.59,2026-05-11,Central
+100039,50,47,Football,Sports,6,425.04,2026-05-03,East
+100040,83,51,Remote Car,Toys,8,147.64,2026-04-30,West
+100041,31,55,Sugar 1kg,Grocery,7,431.06,2026-07-08,Central
+100042,96,23,Keyboard,Electronics,7,46.82,2026-05-17,West
+100043,21,78,Curtains,Home,10,401.44,2026-05-07,East
+100044,150,68,Puzzle Set,Toys,10,130.42,2026-05-02,Central
+100045,15,50,Football,Sports,7,89.79,2026-07-07,North
+100046,72,47,Blender,Home,7,383.14,2026-05-21,East
+100047,74,32,Self-Help Guide,Books,6,465.96,2026-05-26,Central
+100048,109,23,Monitor,Electronics,5,212.21,2026-07-01,West
+100049,101,64,Self-Help Guide,Books,4,449.69,2026-06-23,Central
+100050,120,40,Dumbbell Set,Sports,6,83.02,2026-06-17,South
+100051,141,52,Fiction Novel,Books,5,194.74,2026-07-04,North
+100052,143,76,Cricket Bat,Sports,4,242.29,2026-05-23,West
+100053,148,18,Smartphone,Electronics,8,475.84,2026-05-14,East
+100054,132,58,Smartphone,Electronics,2,296.19,2026-04-26,North
+100055,2,24,Monitor,Electronics,5,413.57,2026-05-23,East
+100056,48,45,Cap,Apparel,1,459.63,2026-05-31,South
+100057,17,42,Dumbbell Set,Sports,10,440.2,2026-05-23,West
+100058,7,24,Sugar 1kg,Grocery,7,334.51,2026-04-27,Central
+100059,14,60,Monitor,Electronics,9,19.35,2026-05-16,South
+100060,129,66,Wheat Flour 5kg,Grocery,9,455.77,2026-06-29,North
+100061,6,18,Sneakers,Apparel,1,30.57,2026-04-21,Central
+100062,145,33,Board Game,Toys,3,33.33,2026-04-30,Central
+100063,140,25,Board Game,Toys,8,350.57,2026-04-15,Central
+100064,69,30,Football,Sports,2,254.74,2026-07-08,North
+100065,95,23,Table Lamp,Home,9,81.83,2026-05-23,Central
+100066,3,35,Cricket Bat,Sports,1,490.2,2026-06-24,West
+100067,9,22,Dumbbell Set,Sports,7,25.96,2026-05-27,South
+100068,62,28,Biography,Books,4,95.85,2026-05-09,North
+100069,69,52,Cap,Apparel,8,320.02,2026-05-19,Central
+100070,38,77,Puzzle Set,Toys,6,291.12,2026-06-28,South
+100071,98,45,Table Lamp,Home,10,78.48,2026-06-18,East
+100072,138,47,Table Lamp,Home,2,71.38,2026-06-05,North
+100073,46,56,Cookbook,Books,5,307.44,2026-07-03,East
+100074,24,43,Board Game,Toys,9,296.21,2026-06-04,South
+100075,6,36,Remote Car,Toys,5,239.7,2026-04-20,North
+100076,53,53,Rice 5kg,Grocery,6,325.73,2026-05-21,West
+100077,48,33,Action Figure,Toys,8,276.83,2026-05-17,North
+100078,79,40,Bed Sheet Set,Home,10,369.67,2026-05-16,East
+100079,139,71,Curtains,Home,6,262.54,2026-06-30,South
+100080,78,70,Yoga Mat,Sports,4,62.35,2026-06-13,East
+100081,127,69,Laptop,Electronics,1,143.9,2026-04-24,East
+100082,110,37,Jacket,Apparel,1,12.27,2026-06-26,West
+100083,129,44,Curtains,Home,4,81.04,2026-05-09,South
+100084,77,40,Action Figure,Toys,6,497.75,2026-07-01,Central
+100085,47,66,Table Lamp,Home,7,354.18,2026-06-03,West
+100086,51,18,Cap,Apparel,7,264.92,2026-05-15,South
+100087,25,44,Blender,Home,9,494.62,2026-05-08,Central
+100088,121,80,Vacuum Cleaner,Home,7,226.88,2026-04-27,North
+100089,13,70,Yoga Mat,Sports,8,219.72,2026-06-12,East
+100090,46,29,Curtains,Home,3,27.1,2026-06-28,Central
+100091,44,30,Remote Car,Toys,5,295.29,2026-06-24,West
+100092,41,33,Blender,Home,9,320.61,2026-07-04,Central
+100093,101,68,Table Lamp,Home,8,33.76,2026-06-05,West
+100094,133,39,Sneakers,Apparel,10,243.87,2026-05-24,Central
+100095,128,41,Table Lamp,Home,6,455.23,2026-05-10,South
+100096,58,39,Building Blocks,Toys,6,268.05,2026-04-26,East
+100097,60,80,Blender,Home,10,317.26,2026-07-10,South
+100098,48,30,Rice 5kg,Grocery,3,464.09,2026-06-11,North
+100099,47,26,Puzzle Set,Toys,6,8.62,2026-06-04,East
+100100,79,57,Rice 5kg,Grocery,8,312.08,2026-05-09,Central
+100101,115,59,Biography,Books,10,361.74,2026-04-14,South
+100102,70,72,Self-Help Guide,Books,1,367.54,2026-05-02,North
+100103,83,78,Football,Sports,7,485.06,2026-05-14,North
+100104,124,64,Fiction Novel,Books,10,176.51,2026-06-16,West
+100105,7,50,Laptop,Electronics,8,247.4,2026-06-15,Central
+100106,49,79,Children Story,Books,3,397.87,2026-05-31,East
+100107,84,52,Building Blocks,Toys,9,462.73,2026-06-22,East
+100108,9,41,Yoga Mat,Sports,10,59.09,2026-07-08,North
+100109,107,59,Self-Help Guide,Books,8,433.4,2026-05-04,West
+100110,58,21,Yoga Mat,Sports,10,312.84,2026-04-30,South
+100111,1,77,Tea 250g,Grocery,6,340.26,2026-06-02,East
+100112,105,74,Monitor,Electronics,7,122.64,2026-06-05,West
+100113,53,67,Cap,Apparel,9,152.98,2026-05-25,West
+100114,18,35,Puzzle Set,Toys,6,97.86,2026-06-06,Central
+100115,52,46,Building Blocks,Toys,8,404.68,2026-05-12,East
+100116,117,43,Self-Help Guide,Books,6,289.56,2026-06-15,North
+100117,106,64,Tea 250g,Grocery,6,199.22,2026-04-25,East
+100118,52,26,Cookbook,Books,2,38.25,2026-05-28,South
+100119,3,37,Jeans,Apparel,5,319.1,2026-05-23,Central
+100120,134,78,Jacket,Apparel,10,272.72,2026-06-04,West
+100121,135,42,Cookbook,Books,3,166.04,2026-06-10,Central
+100122,148,64,Cookbook,Books,3,328.45,2026-05-25,East
+100123,37,36,Smartphone,Electronics,4,81.94,2026-04-26,South
+100124,10,53,Fiction Novel,Books,3,392.99,2026-06-16,West
+100125,72,77,Puzzle Set,Toys,10,338.93,2026-04-25,South
+100126,41,67,Dumbbell Set,Sports,5,283.27,2026-04-21,North
+100127,98,38,T-Shirt,Apparel,10,258.8,2026-06-03,Central
+100128,141,78,Blender,Home,8,25.33,2026-07-08,North
+100129,10,80,Smartphone,Electronics,5,260.46,2026-05-21,West
+100130,128,25,T-Shirt,Apparel,7,34.96,2026-07-07,South
+100131,32,79,Self-Help Guide,Books,4,200.09,2026-06-01,South
+100132,44,25,T-Shirt,Apparel,5,5.61,2026-07-11,Central
+100133,74,19,Headphones,Electronics,4,218.51,2026-06-17,East
+100134,80,34,Football,Sports,3,125.03,2026-04-27,South
+100135,103,39,Biography,Books,3,168.71,2026-04-25,South
+100136,75,47,Biography,Books,9,79.47,2026-07-07,West
+100137,21,19,Building Blocks,Toys,10,9.58,2026-06-13,Central
+100138,24,24,Tea 250g,Grocery,8,124.61,2026-07-09,West
+100139,89,61,Headphones,Electronics,9,7.35,2026-06-21,South
+100140,69,28,Football,Sports,9,428.47,2026-05-17,West
+100141,138,53,Jeans,Apparel,5,303.7,2026-06-19,Central
+100142,111,69,Fiction Novel,Books,2,400.61,2026-06-09,South
+100143,33,50,Monitor,Electronics,5,162.23,2026-06-15,Central
+100144,111,39,Keyboard,Electronics,4,86.92,2026-07-09,North
+100145,107,36,Action Figure,Toys,8,161.99,2026-04-26,North
+100146,36,25,Fiction Novel,Books,8,348.08,2026-05-19,North
+100147,77,25,Laptop,Electronics,10,6.98,2026-05-01,Central
+100148,87,54,Headphones,Electronics,4,449.16,2026-04-13,North
+100149,81,28,Keyboard,Electronics,7,140.23,2026-06-04,West
+100150,20,36,Headphones,Electronics,4,418.94,2026-05-19,West
+100151,90,27,Rice 5kg,Grocery,3,437.57,2026-07-07,Central
+100152,28,52,Sugar 1kg,Grocery,6,340.42,2026-05-18,South
+100153,86,34,Table Lamp,Home,8,491.79,2026-05-04,North
+100154,142,18,Cap,Apparel,1,262.51,2026-05-26,West
+100155,15,66,Jacket,Apparel,9,200.53,2026-04-18,North
+100156,54,78,Puzzle Set,Toys,3,103.77,2026-06-28,North
+100157,137,33,Children Story,Books,3,237.55,2026-04-14,Central
+100158,97,41,Dumbbell Set,Sports,5,372.15,2026-04-23,East
+100159,118,77,Action Figure,Toys,6,56.78,2026-05-24,West
+100160,130,68,Self-Help Guide,Books,6,106.18,2026-04-25,North
+100161,4,31,Table Lamp,Home,10,191.69,2026-05-31,Central
+100162,95,42,Running Shoes,Sports,7,306.33,2026-04-23,South
+100163,62,18,Bed Sheet Set,Home,7,468.01,2026-06-07,East
+100164,51,41,Blender,Home,4,69.9,2026-06-24,South
+100165,103,20,T-Shirt,Apparel,4,477.67,2026-06-14,West
+100166,71,65,Rice 5kg,Grocery,6,142.67,2026-07-03,Central
+100167,28,48,Vacuum Cleaner,Home,6,236.87,2026-04-15,East
+100168,2,48,Rice 5kg,Grocery,1,328.0,2026-07-07,Central
+100169,17,32,Puzzle Set,Toys,3,150.91,2026-04-23,South
+100170,116,74,Yoga Mat,Sports,2,491.27,2026-04-24,Central
+100171,11,43,Cap,Apparel,2,155.71,2026-05-20,South
+100172,123,71,Bed Sheet Set,Home,8,273.47,2026-07-03,West
+100173,38,46,Blender,Home,2,426.71,2026-07-04,South
+100174,111,36,Puzzle Set,Toys,9,205.4,2026-05-06,South
+100175,116,20,Monitor,Electronics,3,471.06,2026-07-09,East
+100176,110,24,Smartphone,Electronics,4,424.01,2026-04-22,South
+100177,63,21,Building Blocks,Toys,5,126.4,2026-05-14,Central
+100178,87,73,Building Blocks,Toys,8,267.77,2026-04-26,South
+100179,37,36,Yoga Mat,Sports,2,470.31,2026-06-12,North
+100180,50,50,Fiction Novel,Books,3,267.22,2026-05-03,East
+100181,66,40,Jacket,Apparel,2,67.2,2026-04-28,North
+100182,126,78,Fiction Novel,Books,2,279.44,2026-05-29,North
+100183,38,73,Cookbook,Books,1,63.88,2026-06-27,North
+100184,138,56,Fiction Novel,Books,1,203.22,2026-06-13,East
+100185,29,70,Bed Sheet Set,Home,10,410.06,2026-05-13,Central
+100186,126,27,Yoga Mat,Sports,9,173.99,2026-05-30,Central
+100187,52,21,Blender,Home,8,313.24,2026-04-19,North
+100188,125,31,Dumbbell Set,Sports,3,221.8,2026-05-01,Central
+100189,1,52,Sneakers,Apparel,10,144.04,2026-05-05,Central
+100190,120,26,Smartphone,Electronics,5,317.98,2026-05-31,North
+100191,139,58,Vacuum Cleaner,Home,4,364.46,2026-06-28,West
+100192,99,55,Vacuum Cleaner,Home,1,475.28,2026-05-13,East
+100193,27,23,Vacuum Cleaner,Home,7,423.77,2026-05-22,East
+100194,44,74,Keyboard,Electronics,8,495.94,2026-06-01,West
+100195,99,28,Bed Sheet Set,Home,4,474.03,2026-05-05,West
+100196,60,43,Sneakers,Apparel,9,361.29,2026-05-06,East
+100197,137,38,Puzzle Set,Toys,5,325.3,2026-05-07,East
+100198,70,45,Sneakers,Apparel,3,50.4,2026-06-05,North
+100199,99,64,Sneakers,Apparel,7,14.78,2026-06-30,Central
+100200,25,67,Cap,Apparel,10,127.11,2026-06-24,Central
+100201,20,72,Self-Help Guide,Books,3,73.63,2026-06-26,South
+100202,138,75,Cooking Oil 1L,Grocery,8,273.33,2026-05-12,South
+100203,143,54,Table Lamp,Home,7,131.28,2026-05-03,South
+100204,108,79,Building Blocks,Toys,6,344.29,2026-06-13,South
+100205,61,62,Blender,Home,9,307.06,2026-05-24,South
+100206,128,71,Blender,Home,4,274.55,2026-04-18,South
+100207,95,69,Puzzle Set,Toys,4,125.88,2026-06-02,East
+100208,48,71,Children Story,Books,10,373.77,2026-04-19,Central
+100209,115,24,Self-Help Guide,Books,5,230.94,2026-06-21,West
+100210,96,36,Sugar 1kg,Grocery,4,295.05,2026-05-14,South
+100211,33,59,Jacket,Apparel,9,430.98,2026-06-16,East
+100212,6,39,Cooking Oil 1L,Grocery,5,420.39,2026-07-11,West
+100213,117,56,Rice 5kg,Grocery,2,198.08,2026-05-10,East
+100214,142,27,Cookbook,Books,1,311.74,2026-06-24,East
+100215,148,57,Children Story,Books,1,73.31,2026-06-15,East
+100216,72,73,Yoga Mat,Sports,3,60.36,2026-06-17,West
+100217,27,27,Board Game,Toys,5,278.33,2026-05-21,South
+100218,120,59,Vacuum Cleaner,Home,1,499.71,2026-05-11,Central
+100219,15,61,Headphones,Electronics,8,488.45,2026-07-02,South
+100220,27,44,Jeans,Apparel,3,337.77,2026-05-31,North
+100221,119,60,Yoga Mat,Sports,9,411.51,2026-06-12,Central
+100222,36,65,Jeans,Apparel,8,248.17,2026-06-13,Central
+100223,22,53,Tea 250g,Grocery,9,52.57,2026-06-17,South
+100224,43,22,Cooking Oil 1L,Grocery,6,5.26,2026-05-24,North
+100225,117,24,Headphones,Electronics,1,327.87,2026-04-26,West
+100226,4,27,Yoga Mat,Sports,1,412.45,2026-06-26,Central
+100227,123,20,Bed Sheet Set,Home,1,200.27,2026-06-01,East
+100228,50,65,Football,Sports,3,376.38,2026-06-18,East
+100229,56,43,Football,Sports,3,108.15,2026-06-14,West
+100230,114,23,Running Shoes,Sports,4,91.8,2026-07-01,North
+100231,60,62,Keyboard,Electronics,10,72.92,2026-07-06,Central
+100232,138,42,Building Blocks,Toys,2,487.92,2026-06-01,Central
+100233,29,56,Children Story,Books,3,329.76,2026-06-01,Central
+100234,1,53,Jeans,Apparel,8,415.13,2026-05-06,East
+100235,4,51,Sneakers,Apparel,1,302.77,2026-05-31,South
+100236,44,44,Table Lamp,Home,3,414.17,2026-06-18,West
+100237,58,65,Jacket,Apparel,3,263.35,2026-06-27,North
+100238,96,60,Jacket,Apparel,9,5.53,2026-05-22,North
+100239,135,66,Smartphone,Electronics,7,90.12,2026-05-19,Central
+100240,125,47,Fiction Novel,Books,9,34.45,2026-05-30,Central
+100241,88,47,Jeans,Apparel,2,341.37,2026-05-30,North
+100242,63,31,Tea 250g,Grocery,2,92.19,2026-07-03,East
+100243,130,29,Laptop,Electronics,4,183.58,2026-05-14,South
+100244,52,34,Headphones,Electronics,10,106.67,2026-06-09,West
+100245,140,62,Running Shoes,Sports,1,58.16,2026-07-09,North
+100246,62,25,Headphones,Electronics,2,378.36,2026-05-17,Central
+100247,79,27,Keyboard,Electronics,10,26.87,2026-05-10,South
+100248,71,77,T-Shirt,Apparel,1,404.06,2026-06-12,East
+100249,147,38,Fiction Novel,Books,5,249.37,2026-04-30,South
+100250,121,43,Children Story,Books,8,68.39,2026-06-07,East
+100251,29,79,Remote Car,Toys,2,433.74,2026-06-22,North
+100252,101,43,Puzzle Set,Toys,5,318.41,2026-06-09,East
+100253,140,64,Cap,Apparel,4,167.98,2026-04-30,South
+100254,58,47,Curtains,Home,3,279.43,2026-05-21,West
+100255,52,22,Jeans,Apparel,4,51.85,2026-04-15,South
+100256,146,42,Wheat Flour 5kg,Grocery,9,283.52,2026-05-07,South
+100257,39,51,Dumbbell Set,Sports,9,464.11,2026-05-25,North
+100258,149,21,Building Blocks,Toys,7,199.28,2026-05-12,Central
+100259,87,79,Keyboard,Electronics,1,24.08,2026-04-20,Central
+100260,13,19,Board Game,Toys,4,426.81,2026-05-22,West
+100261,70,46,Wheat Flour 5kg,Grocery,1,394.39,2026-06-23,Central
+100262,149,41,Cap,Apparel,9,138.82,2026-04-23,East
+100263,117,27,Building Blocks,Toys,5,270.56,2026-06-02,South
+100264,119,71,Fiction Novel,Books,9,299.16,2026-04-16,North
+100265,57,25,Children Story,Books,2,406.43,2026-05-20,East
+100266,96,79,Vacuum Cleaner,Home,8,215.36,2026-05-22,West
+100267,63,26,Cookbook,Books,2,398.4,2026-06-30,South
+100268,106,37,Cricket Bat,Sports,8,16.87,2026-06-16,Central
+100269,70,45,Biography,Books,7,85.88,2026-05-27,West
+100270,119,56,Building Blocks,Toys,2,233.55,2026-06-08,North
+100271,33,46,Biography,Books,2,98.29,2026-04-19,East
+100272,77,77,T-Shirt,Apparel,2,405.44,2026-07-03,East
+100273,13,54,Cap,Apparel,7,436.35,2026-06-19,Central
+100274,21,45,Remote Car,Toys,4,269.63,2026-06-03,North
+100275,144,59,Cap,Apparel,1,354.37,2026-05-29,East
+100276,59,20,Jacket,Apparel,4,419.55,2026-04-21,Central
+100277,9,18,Fiction Novel,Books,9,82.1,2026-06-16,West
+100278,131,53,Blender,Home,8,225.28,2026-04-20,South
+100279,146,36,Fiction Novel,Books,4,98.73,2026-06-26,East
+100280,30,23,T-Shirt,Apparel,7,355.38,2026-04-16,Central
+100281,147,57,Curtains,Home,9,471.97,2026-06-30,West
+100282,46,52,Keyboard,Electronics,4,449.97,2026-05-01,East
+100283,106,66,Tea 250g,Grocery,5,230.92,2026-06-02,Central
+100284,30,42,Jeans,Apparel,2,43.33,2026-06-09,North
+100285,67,30,Table Lamp,Home,10,308.05,2026-05-07,North
+100286,130,30,Smartphone,Electronics,3,113.26,2026-06-27,Central
+100287,141,72,Jacket,Apparel,10,122.0,2026-05-13,East
+100288,140,21,Smartphone,Electronics,2,286.44,2026-06-28,North
+100289,81,59,Cap,Apparel,7,104.92,2026-06-18,East
+100290,98,72,Running Shoes,Sports,7,177.21,2026-05-17,Central
+100291,34,43,Laptop,Electronics,5,473.12,2026-05-30,Central
+100292,19,52,Jeans,Apparel,5,163.76,2026-05-03,North
+100293,101,28,Sugar 1kg,Grocery,5,118.18,2026-06-26,West
+100294,108,77,Running Shoes,Sports,8,58.12,2026-06-26,North
+100295,78,19,Puzzle Set,Toys,6,221.15,2026-05-25,South
+100296,77,48,Fiction Novel,Books,10,38.08,2026-05-29,East
+100297,35,63,Football,Sports,7,30.16,2026-06-20,East
+100298,75,74,Fiction Novel,Books,3,34.86,2026-05-30,East
+100299,98,65,Running Shoes,Sports,8,216.94,2026-05-08,East
+100300,116,57,Building Blocks,Toys,4,332.95,2026-04-25,South
+100301,145,62,Dumbbell Set,Sports,4,215.42,2026-04-19,West
+100302,7,64,Yoga Mat,Sports,5,111.67,2026-05-27,East
+100303,20,42,Action Figure,Toys,2,315.28,2026-06-10,North
+100304,110,35,Yoga Mat,Sports,6,478.24,2026-04-22,North
+100305,30,42,Cricket Bat,Sports,3,267.05,2026-06-16,North
+100306,26,62,Self-Help Guide,Books,9,182.05,2026-05-04,North
+100307,23,42,Football,Sports,3,157.62,2026-04-30,South
+100308,125,62,Monitor,Electronics,2,243.16,2026-05-23,North
+100309,113,24,Sugar 1kg,Grocery,9,226.88,2026-05-20,East
+100310,51,40,Yoga Mat,Sports,2,236.4,2026-06-20,North
+100311,37,75,Jeans,Apparel,8,160.35,2026-05-08,North
+100312,3,45,Cooking Oil 1L,Grocery,8,187.79,2026-06-30,South
+100313,115,21,Cookbook,Books,10,251.48,2026-05-24,West
+100314,94,80,Building Blocks,Toys,5,445.44,2026-04-24,West
+100315,119,40,Running Shoes,Sports,5,45.17,2026-05-27,West
+100316,71,49,Headphones,Electronics,5,286.24,2026-05-30,East
+100317,126,80,Football,Sports,2,116.46,2026-05-15,North
+100318,116,80,Cricket Bat,Sports,7,445.5,2026-04-26,Central
+100319,61,65,Cooking Oil 1L,Grocery,3,305.12,2026-06-30,West
+100320,150,53,Biography,Books,7,89.05,2026-06-10,South
+100321,9,57,Rice 5kg,Grocery,10,204.43,2026-05-05,North
+100322,101,30,Cricket Bat,Sports,8,406.93,2026-05-11,North
+100323,137,66,Cookbook,Books,2,340.47,2026-04-20,Central
+100324,145,35,Football,Sports,4,135.98,2026-06-20,Central
+100325,65,62,Headphones,Electronics,3,389.02,2026-04-14,West
+100326,111,70,Football,Sports,9,7.13,2026-06-07,South
+100327,150,73,Puzzle Set,Toys,1,107.96,2026-06-09,Central
+100328,116,23,Table Lamp,Home,2,374.8,2026-04-30,South
+100329,29,28,Cooking Oil 1L,Grocery,2,207.97,2026-06-20,East
+100330,79,58,Table Lamp,Home,8,491.58,2026-04-25,West
+100331,61,33,Wheat Flour 5kg,Grocery,10,126.71,2026-05-14,Central
+100332,146,24,Cricket Bat,Sports,5,104.28,2026-05-05,East
+100333,70,32,Rice 5kg,Grocery,3,399.05,2026-06-05,South
+100334,96,34,Biography,Books,7,131.09,2026-04-30,South
+100335,142,50,Rice 5kg,Grocery,5,116.22,2026-07-09,East
+100336,39,20,Dumbbell Set,Sports,1,321.43,2026-06-06,North
+100337,32,42,Table Lamp,Home,10,426.24,2026-06-27,South
+100338,79,21,Cricket Bat,Sports,9,156.37,2026-06-21,Central
+100339,114,55,Monitor,Electronics,2,391.51,2026-05-24,North
+100340,147,45,Fiction Novel,Books,1,266.09,2026-05-07,Central
+100341,124,28,Self-Help Guide,Books,8,147.49,2026-07-07,East
+100342,47,49,Keyboard,Electronics,7,293.41,2026-06-20,East
+100343,119,78,Cookbook,Books,10,127.13,2026-04-28,West
+100344,38,50,Yoga Mat,Sports,8,398.64,2026-05-11,North
+100345,109,69,Curtains,Home,10,492.17,2026-07-11,South
+100346,99,47,Jeans,Apparel,1,51.43,2026-05-15,Central
+100347,132,24,Puzzle Set,Toys,3,394.96,2026-05-17,West
+100348,73,73,Sneakers,Apparel,8,386.25,2026-04-14,South
+100349,91,36,Cooking Oil 1L,Grocery,7,415.65,2026-06-20,Central
+100350,138,62,Headphones,Electronics,4,250.32,2026-06-22,East
+100351,53,69,Blender,Home,9,20.29,2026-06-01,Central
+100352,131,21,Jacket,Apparel,4,132.52,2026-04-17,West
+100353,112,64,Curtains,Home,9,111.88,2026-06-21,East
+100354,120,33,Bed Sheet Set,Home,8,18.46,2026-05-02,South
+100355,107,24,Cap,Apparel,7,373.28,2026-06-02,Central
+100356,19,46,Blender,Home,1,104.76,2026-05-30,West
+100357,122,21,Keyboard,Electronics,4,291.41,2026-04-27,North
+100358,26,74,Smartphone,Electronics,7,169.42,2026-04-15,Central
+100359,32,26,Cricket Bat,Sports,1,64.45,2026-06-15,South
+100360,14,22,Laptop,Electronics,1,414.49,2026-04-13,North
+100361,117,20,Football,Sports,7,441.68,2026-07-04,South
+100362,141,62,Puzzle Set,Toys,5,176.3,2026-05-26,East
+100363,26,44,Wheat Flour 5kg,Grocery,8,134.05,2026-07-05,East
+100364,120,71,Sugar 1kg,Grocery,7,344.59,2026-06-19,South
+100365,12,73,Board Game,Toys,8,157.29,2026-04-23,West
+100366,98,75,Wheat Flour 5kg,Grocery,2,286.57,2026-05-10,South
+100367,84,35,Cooking Oil 1L,Grocery,7,307.12,2026-06-11,North
+100368,50,61,Board Game,Toys,7,342.88,2026-06-29,West
+100369,68,21,Building Blocks,Toys,5,47.92,2026-05-05,Central
+100370,125,64,Cooking Oil 1L,Grocery,8,415.73,2026-06-02,South
+100371,115,78,Bed Sheet Set,Home,5,252.1,2026-07-08,North
+100372,140,48,Action Figure,Toys,10,302.99,2026-04-19,East
+100373,11,43,Self-Help Guide,Books,6,243.39,2026-07-01,East
+100374,84,47,Cookbook,Books,10,228.04,2026-05-28,Central
+100375,33,27,Building Blocks,Toys,1,5.28,2026-06-03,West
+100376,81,64,Vacuum Cleaner,Home,8,287.14,2026-05-03,North
+100377,142,78,Fiction Novel,Books,2,315.19,2026-07-02,North
+100378,47,43,Jeans,Apparel,3,119.19,2026-05-15,West
+100379,76,27,Tea 250g,Grocery,8,425.62,2026-04-17,South
+100380,109,36,Children Story,Books,4,135.12,2026-06-21,South
+100381,150,18,Puzzle Set,Toys,10,265.75,2026-05-05,South
+100382,61,76,Action Figure,Toys,4,266.63,2026-04-25,South
+100383,46,77,Board Game,Toys,5,492.88,2026-06-21,East
+100384,88,68,Children Story,Books,10,163.82,2026-04-21,South
+100385,85,28,Puzzle Set,Toys,6,320.15,2026-07-04,East
+100386,122,39,Sneakers,Apparel,5,67.98,2026-05-05,South
+100387,128,80,Blender,Home,5,117.79,2026-05-25,North
+100388,27,19,Running Shoes,Sports,10,92.62,2026-05-23,South
+100389,42,61,Sugar 1kg,Grocery,1,32.19,2026-04-22,Central
+100390,4,71,Board Game,Toys,2,305.25,2026-07-10,North
+100391,67,42,Wheat Flour 5kg,Grocery,1,402.36,2026-05-12,West
+100392,83,29,Fiction Novel,Books,6,277.0,2026-07-11,Central
+100393,31,68,Building Blocks,Toys,7,363.78,2026-04-22,North
+100394,131,49,Board Game,Toys,6,241.23,2026-04-17,South
+100395,34,64,Yoga Mat,Sports,1,179.35,2026-05-06,East
+100396,49,45,Remote Car,Toys,6,307.15,2026-07-10,West
+100397,122,31,Action Figure,Toys,8,55.88,2026-05-26,Central
+100398,105,33,Table Lamp,Home,2,115.68,2026-05-18,North
+100399,63,23,Puzzle Set,Toys,2,413.09,2026-06-27,East
+100400,92,76,Biography,Books,6,462.86,2026-06-23,North
+100401,2,73,Curtains,Home,8,485.25,2026-05-27,North
+100402,29,52,Cookbook,Books,8,425.65,2026-04-15,North
+100403,93,48,Monitor,Electronics,5,288.06,2026-04-18,East
+100404,107,22,Sugar 1kg,Grocery,8,425.24,2026-05-06,West
+100405,77,52,Bed Sheet Set,Home,4,484.88,2026-05-07,North
+100406,146,29,Cricket Bat,Sports,4,234.64,2026-06-08,South
+100407,111,24,Board Game,Toys,3,430.48,2026-05-26,West
+100408,118,33,T-Shirt,Apparel,6,463.7,2026-04-26,West
+100409,104,58,Smartphone,Electronics,10,79.55,2026-07-03,East
+100410,129,39,Monitor,Electronics,4,240.28,2026-05-12,North
+100411,43,50,Dumbbell Set,Sports,4,423.62,2026-06-29,West
+100412,6,46,Vacuum Cleaner,Home,9,327.14,2026-04-27,Central
+100413,133,61,Rice 5kg,Grocery,5,75.11,2026-06-10,South
+100414,20,20,Rice 5kg,Grocery,6,74.19,2026-05-11,South
+100415,63,52,Wheat Flour 5kg,Grocery,6,143.42,2026-05-10,East
+100416,46,41,Monitor,Electronics,4,58.79,2026-05-17,West
+100417,38,39,T-Shirt,Apparel,5,200.07,2026-06-01,West
+100418,128,51,Cricket Bat,Sports,3,15.81,2026-06-07,East
+100419,52,71,Puzzle Set,Toys,5,54.64,2026-05-04,North
+100420,49,19,Running Shoes,Sports,10,383.1,2026-04-18,West
+100421,119,49,Cookbook,Books,7,464.94,2026-05-03,Central
+100422,55,46,Self-Help Guide,Books,10,77.64,2026-07-08,East
+100423,149,29,Yoga Mat,Sports,1,228.99,2026-07-03,North
+100424,1,48,Football,Sports,2,240.06,2026-06-12,Central
+100425,8,63,Laptop,Electronics,10,136.58,2026-06-23,West
+100426,83,44,Blender,Home,1,253.69,2026-07-03,Central
+100427,39,73,Children Story,Books,6,430.47,2026-04-15,North
+100428,63,71,Blender,Home,9,267.71,2026-06-16,South
+100429,28,62,Children Story,Books,4,20.38,2026-06-21,East
+100430,108,60,Jacket,Apparel,5,339.03,2026-06-23,North
+100431,54,43,Jeans,Apparel,4,359.79,2026-05-27,East
+100432,16,71,Table Lamp,Home,1,110.85,2026-06-09,East
+100433,52,64,Keyboard,Electronics,1,249.83,2026-06-03,East
+100434,102,65,Keyboard,Electronics,4,404.44,2026-06-20,North
+100435,91,27,Children Story,Books,8,358.23,2026-06-21,West
+100436,80,28,Biography,Books,2,268.96,2026-06-11,East
+100437,92,39,Cricket Bat,Sports,1,464.2,2026-06-01,West
+100438,142,24,Cooking Oil 1L,Grocery,8,140.58,2026-07-08,South
+100439,42,35,Cricket Bat,Sports,2,192.42,2026-06-10,East
+100440,52,38,Cap,Apparel,4,17.48,2026-06-11,North
+100441,114,55,Cooking Oil 1L,Grocery,10,464.62,2026-06-15,North
+100442,140,37,Table Lamp,Home,1,383.55,2026-05-25,West
+100443,135,28,Running Shoes,Sports,5,384.6,2026-05-29,West
+100444,11,76,Dumbbell Set,Sports,5,497.16,2026-06-14,North
+100445,14,35,Table Lamp,Home,7,21.92,2026-07-08,West
+100446,121,55,Dumbbell Set,Sports,6,53.45,2026-05-01,Central
+100447,63,71,Yoga Mat,Sports,1,226.87,2026-04-14,East
+100448,128,44,Tea 250g,Grocery,1,138.82,2026-06-06,Central
+100449,64,65,Children Story,Books,4,253.74,2026-04-20,North
+100450,57,49,Jacket,Apparel,1,179.21,2026-06-18,North
+100451,63,48,Puzzle Set,Toys,9,132.08,2026-05-23,West
+100452,75,78,Fiction Novel,Books,6,75.34,2026-05-02,Central
+100453,26,32,Biography,Books,9,294.16,2026-05-22,South
+100454,142,25,Rice 5kg,Grocery,4,361.92,2026-04-19,East
+100455,90,29,Rice 5kg,Grocery,9,38.43,2026-06-11,East
+100456,11,59,Vacuum Cleaner,Home,4,468.84,2026-06-18,North
+100457,28,34,Tea 250g,Grocery,4,295.88,2026-06-18,South
+100458,71,27,Football,Sports,8,499.88,2026-06-02,North
+100459,131,34,Football,Sports,5,461.57,2026-06-13,Central
+100460,88,76,Keyboard,Electronics,7,160.79,2026-07-01,Central
+100461,68,64,Jeans,Apparel,5,99.07,2026-05-11,East
+100462,72,62,Children Story,Books,7,24.18,2026-06-19,North
+100463,51,55,Monitor,Electronics,7,51.54,2026-07-02,West
+100464,61,73,Children Story,Books,5,163.48,2026-05-05,North
+100465,81,47,Cookbook,Books,3,35.01,2026-04-24,East
+100466,100,42,Jacket,Apparel,2,134.64,2026-06-19,North
+100467,59,33,Sneakers,Apparel,4,269.28,2026-06-12,Central
+100468,44,55,Cricket Bat,Sports,3,263.38,2026-06-07,Central
+100469,120,40,Keyboard,Electronics,1,217.4,2026-04-20,Central
+100470,121,46,Puzzle Set,Toys,1,283.19,2026-04-14,North
+100471,113,19,Laptop,Electronics,6,363.1,2026-05-09,Central
+100472,139,56,Biography,Books,5,422.02,2026-05-16,West
+100473,6,24,Curtains,Home,6,112.05,2026-07-07,North
+100474,74,44,Self-Help Guide,Books,1,172.82,2026-05-14,North
+100475,31,61,Action Figure,Toys,1,444.57,2026-06-14,West
+100476,42,36,Cricket Bat,Sports,2,355.55,2026-06-24,Central
+100477,47,56,Action Figure,Toys,3,24.56,2026-06-22,North
+100478,135,18,Dumbbell Set,Sports,10,474.69,2026-07-08,West
+100479,71,33,Sneakers,Apparel,5,220.89,2026-06-23,North
+100480,85,45,Sneakers,Apparel,3,449.57,2026-05-26,East
+100481,12,42,Board Game,Toys,4,94.45,2026-04-28,West
+100482,42,28,T-Shirt,Apparel,2,250.66,2026-06-16,West
+100483,5,78,Board Game,Toys,1,204.62,2026-04-27,West
+100484,60,80,Smartphone,Electronics,4,103.07,2026-06-18,South
+100485,75,70,Headphones,Electronics,6,191.48,2026-06-04,South
+100486,111,44,Yoga Mat,Sports,1,434.78,2026-06-29,West
+100487,86,59,Yoga Mat,Sports,1,89.31,2026-05-22,West
+100488,143,36,Headphones,Electronics,1,37.87,2026-05-07,West
+100489,126,22,Children Story,Books,1,16.76,2026-05-09,Central
+100490,111,32,Headphones,Electronics,5,215.99,2026-04-26,East
+100491,74,19,Sugar 1kg,Grocery,6,494.6,2026-04-23,East
+100492,142,21,Wheat Flour 5kg,Grocery,3,443.74,2026-04-28,East
+100493,103,66,Monitor,Electronics,3,212.19,2026-04-20,North
+100494,40,47,Jeans,Apparel,5,156.21,2026-05-26,South
+100495,55,20,Yoga Mat,Sports,2,436.69,2026-04-25,South
+100496,68,61,Puzzle Set,Toys,10,122.58,2026-06-29,Central
+100497,2,25,Blender,Home,1,382.31,2026-05-21,North
+100498,51,65,Cookbook,Books,2,298.11,2026-07-07,North
+100499,54,53,Sneakers,Apparel,1,299.62,2026-04-27,North
+100500,60,29,Children Story,Books,6,279.85,2026-06-18,North
+100501,119,61,Puzzle Set,Toys,8,446.81,2026-06-22,South
+100502,80,53,Yoga Mat,Sports,8,168.24,2026-06-19,South
+100503,103,75,Curtains,Home,10,211.37,2026-05-24,North
+100504,53,24,Curtains,Home,4,266.18,2026-05-29,South
+100505,140,66,Laptop,Electronics,2,103.0,2026-04-26,West
+100506,23,74,Running Shoes,Sports,10,38.97,2026-07-03,West
+100507,95,34,Monitor,Electronics,8,414.96,2026-04-26,Central
+100508,71,38,Running Shoes,Sports,10,478.7,2026-05-20,West
+100509,100,43,Headphones,Electronics,5,379.28,2026-06-24,South
+100510,1,30,Biography,Books,7,243.28,2026-06-27,East
+100511,8,48,Football,Sports,5,293.57,2026-07-06,West
+100512,94,63,Remote Car,Toys,2,396.17,2026-05-13,West
+100513,81,19,Dumbbell Set,Sports,7,55.09,2026-04-17,North
+100514,147,72,Tea 250g,Grocery,6,49.75,2026-05-25,West
+100515,34,18,Jacket,Apparel,8,414.58,2026-06-25,South
+100516,45,39,Board Game,Toys,8,432.73,2026-05-19,East
+100517,78,34,Monitor,Electronics,4,29.94,2026-06-08,West
+100518,25,41,Cooking Oil 1L,Grocery,10,255.05,2026-06-24,Central
+100519,16,32,Cookbook,Books,4,408.79,2026-04-17,Central
+100520,121,68,Cap,Apparel,6,306.29,2026-05-03,North
+100521,61,30,Children Story,Books,1,462.03,2026-06-25,Central
+100522,149,52,Self-Help Guide,Books,7,410.63,2026-05-26,South
+100523,6,57,Puzzle Set,Toys,7,475.5,2026-06-24,East
+100524,127,21,Dumbbell Set,Sports,6,468.85,2026-06-17,Central
+100525,97,73,Headphones,Electronics,5,212.78,2026-05-02,Central
+100526,106,32,Smartphone,Electronics,4,77.19,2026-07-03,Central
+100527,83,80,Smartphone,Electronics,3,85.79,2026-04-20,South
+100528,116,57,Curtains,Home,3,79.74,2026-06-08,Central
+100529,136,77,Children Story,Books,9,317.49,2026-07-07,East
+100530,78,61,Action Figure,Toys,6,479.26,2026-05-15,North
+100531,118,27,Biography,Books,4,11.14,2026-06-26,Central
+100532,1,45,Vacuum Cleaner,Home,6,128.66,2026-05-27,South
+100533,57,20,Headphones,Electronics,10,90.6,2026-04-23,West
+100534,83,52,Cap,Apparel,3,323.65,2026-06-15,East
+100535,43,52,Running Shoes,Sports,7,17.39,2026-06-12,South
+100536,131,19,Cooking Oil 1L,Grocery,9,340.76,2026-05-31,West
+100537,78,60,Monitor,Electronics,7,201.05,2026-06-19,East
+100538,69,59,Monitor,Electronics,1,12.82,2026-07-03,Central
+100539,113,47,Puzzle Set,Toys,9,274.88,2026-05-15,North
+100540,121,72,Remote Car,Toys,10,463.46,2026-05-10,North
+100541,126,40,T-Shirt,Apparel,1,101.34,2026-06-16,South
+100542,131,39,Monitor,Electronics,3,228.29,2026-06-01,North
+100543,116,58,Headphones,Electronics,9,328.02,2026-04-26,Central
+100544,110,75,Keyboard,Electronics,5,206.39,2026-06-15,North
+100545,143,45,Children Story,Books,5,335.36,2026-05-21,East
+100546,74,19,Table Lamp,Home,2,309.03,2026-05-05,North
+100547,100,21,Yoga Mat,Sports,4,443.89,2026-05-02,Central
+100548,47,66,Football,Sports,1,249.66,2026-05-28,South
+100549,130,53,T-Shirt,Apparel,9,451.56,2026-06-08,South
+100550,53,32,Children Story,Books,6,287.75,2026-04-16,Central
+100551,85,39,Wheat Flour 5kg,Grocery,4,147.83,2026-05-08,West
+100552,89,49,Tea 250g,Grocery,9,316.93,2026-07-04,Central
+100553,65,33,Puzzle Set,Toys,5,108.59,2026-06-25,South
+100554,107,63,Yoga Mat,Sports,9,289.56,2026-06-24,West
+100555,44,70,Cap,Apparel,9,366.06,2026-06-18,Central
+100556,26,71,Cricket Bat,Sports,1,212.98,2026-05-13,Central
+100557,112,22,Tea 250g,Grocery,5,463.84,2026-06-06,South
+100558,81,24,Jacket,Apparel,8,421.14,2026-05-22,South
+100559,60,53,Remote Car,Toys,3,248.35,2026-04-20,East
+100560,92,22,Yoga Mat,Sports,8,236.3,2026-04-22,East
+100561,68,35,Sneakers,Apparel,4,238.58,2026-05-21,South
+100562,19,47,Remote Car,Toys,8,374.1,2026-05-27,Central
+100563,121,54,Smartphone,Electronics,9,80.98,2026-05-14,North
+100564,118,64,Action Figure,Toys,4,337.34,2026-06-16,South
+100565,77,28,Cooking Oil 1L,Grocery,10,193.75,2026-05-29,North
+100566,75,73,Cookbook,Books,2,410.73,2026-04-14,North
+100567,59,76,Blender,Home,9,345.93,2026-04-18,West
+100568,110,69,Blender,Home,6,236.86,2026-06-07,West
+100569,35,40,Curtains,Home,2,323.19,2026-06-14,Central
+100570,46,33,Fiction Novel,Books,9,430.98,2026-06-19,North
+100571,76,51,Cookbook,Books,10,11.01,2026-06-12,East
+100572,139,68,Bed Sheet Set,Home,3,208.12,2026-05-26,South
+100573,112,71,T-Shirt,Apparel,8,72.65,2026-06-19,North
+100574,135,18,Jacket,Apparel,8,279.75,2026-04-22,South
+100575,41,55,Smartphone,Electronics,5,94.85,2026-05-23,North
+100576,14,54,Vacuum Cleaner,Home,10,422.98,2026-05-09,North
+100577,115,72,Blender,Home,4,392.47,2026-06-22,North
+100578,116,49,Sugar 1kg,Grocery,10,116.52,2026-06-25,North
+100579,126,24,Monitor,Electronics,1,441.63,2026-05-25,East
+100580,77,62,Running Shoes,Sports,6,264.92,2026-04-24,West
+100581,138,56,Table Lamp,Home,2,161.3,2026-05-05,North
+100582,76,46,Headphones,Electronics,1,421.35,2026-04-17,West
+100583,25,36,Running Shoes,Sports,8,444.27,2026-06-16,North
+100584,91,40,Smartphone,Electronics,7,259.45,2026-05-05,West
+100585,21,47,Smartphone,Electronics,2,56.14,2026-05-25,North
+100586,48,31,Remote Car,Toys,8,344.99,2026-06-10,West
+100587,141,46,Puzzle Set,Toys,4,418.75,2026-05-20,West
+100588,34,80,Headphones,Electronics,9,291.93,2026-05-06,Central
+100589,53,51,Table Lamp,Home,7,386.35,2026-04-26,South
+100590,92,21,Fiction Novel,Books,5,63.92,2026-05-28,East
+100591,50,54,Cooking Oil 1L,Grocery,8,95.99,2026-05-15,Central
+100592,31,73,Rice 5kg,Grocery,3,24.77,2026-07-07,West
+100593,84,50,Blender,Home,3,300.38,2026-05-30,South
+100594,113,36,Blender,Home,7,31.76,2026-04-19,West
+100595,148,76,Children Story,Books,8,235.28,2026-04-15,South
+100596,79,64,Tea 250g,Grocery,2,228.35,2026-04-29,South
+100597,124,65,Bed Sheet Set,Home,7,323.37,2026-06-23,Central
+100598,79,41,Puzzle Set,Toys,7,394.54,2026-06-17,North
+100599,66,65,Jacket,Apparel,3,108.67,2026-05-24,South
+100600,89,22,Board Game,Toys,1,191.35,2026-06-21,West
+100601,65,37,Remote Car,Toys,9,163.81,2026-06-17,East
+100602,70,59,Yoga Mat,Sports,10,375.16,2026-04-18,East
+100603,63,61,Headphones,Electronics,6,162.27,2026-04-14,East
+100604,126,25,Headphones,Electronics,9,280.68,2026-06-04,East
+100605,6,65,Cap,Apparel,7,231.58,2026-06-21,North
+100606,139,25,Headphones,Electronics,9,140.91,2026-06-19,South
+100607,80,51,Wheat Flour 5kg,Grocery,1,85.13,2026-06-12,North
+100608,47,38,Smartphone,Electronics,5,114.8,2026-05-23,East
+100609,142,43,T-Shirt,Apparel,2,67.8,2026-05-28,North
+100610,86,56,Tea 250g,Grocery,7,493.42,2026-04-14,West
+100611,147,43,Cricket Bat,Sports,3,313.42,2026-06-06,East
+100612,66,76,T-Shirt,Apparel,4,498.55,2026-06-07,North
+100613,98,36,Vacuum Cleaner,Home,10,33.51,2026-05-12,East
+100614,92,62,Cookbook,Books,9,269.03,2026-05-21,North
+100615,69,38,Sugar 1kg,Grocery,2,125.84,2026-07-01,South
+100616,42,62,Running Shoes,Sports,8,8.7,2026-07-08,Central
+100617,102,56,Fiction Novel,Books,1,296.95,2026-07-01,South
+100618,72,41,Puzzle Set,Toys,4,299.18,2026-05-20,West
+100619,85,63,Remote Car,Toys,9,335.08,2026-04-20,West
+100620,107,23,Table Lamp,Home,10,10.54,2026-06-13,South
+100621,34,26,Tea 250g,Grocery,9,88.48,2026-04-27,West
+100622,19,38,Sugar 1kg,Grocery,6,479.06,2026-06-04,West
+100623,24,23,Board Game,Toys,8,78.23,2026-04-19,East
+100624,30,39,Self-Help Guide,Books,7,10.85,2026-05-26,North
+100625,138,27,Jeans,Apparel,8,485.05,2026-05-11,Central
+100626,17,34,Monitor,Electronics,10,163.63,2026-05-19,East
+100627,87,80,Yoga Mat,Sports,2,237.22,2026-06-27,North
+100628,40,76,Remote Car,Toys,10,410.67,2026-06-30,East
+100629,107,31,Sugar 1kg,Grocery,8,438.17,2026-05-11,North
+100630,112,24,Board Game,Toys,8,37.84,2026-06-16,West
+100631,10,78,Yoga Mat,Sports,6,84.37,2026-05-28,South
+100632,140,69,Action Figure,Toys,2,276.73,2026-05-01,South
+100633,71,69,Biography,Books,7,108.99,2026-07-07,Central
+100634,93,70,Self-Help Guide,Books,7,126.2,2026-07-03,East
+100635,13,42,Sugar 1kg,Grocery,8,297.04,2026-07-05,East
+100636,114,65,Smartphone,Electronics,3,445.2,2026-07-04,South
+100637,105,51,Table Lamp,Home,3,355.93,2026-06-01,West
+100638,88,38,Cookbook,Books,5,199.66,2026-07-03,South
+100639,72,25,Sneakers,Apparel,6,160.51,2026-05-19,East
+100640,128,72,Smartphone,Electronics,1,192.1,2026-06-17,West
+100641,10,41,Table Lamp,Home,3,118.9,2026-06-07,North
+100642,108,56,Fiction Novel,Books,10,96.23,2026-05-09,North
+100643,57,32,Action Figure,Toys,10,383.54,2026-04-22,East
+100644,32,79,Vacuum Cleaner,Home,2,323.05,2026-05-05,East
+100645,38,31,Board Game,Toys,9,53.28,2026-05-01,Central
+100646,92,56,Building Blocks,Toys,9,310.59,2026-05-02,East
+100647,33,49,Rice 5kg,Grocery,3,300.9,2026-04-27,Central
+100648,25,73,Blender,Home,4,225.79,2026-06-19,South
+100649,28,27,Biography,Books,8,226.99,2026-05-14,South
+100650,11,69,Headphones,Electronics,6,435.2,2026-04-16,West
+100651,51,18,Keyboard,Electronics,7,306.36,2026-05-13,West
+100652,34,25,Cooking Oil 1L,Grocery,3,391.55,2026-06-22,West
+100653,48,76,Dumbbell Set,Sports,3,229.54,2026-05-24,West
+100654,59,73,Table Lamp,Home,2,425.88,2026-04-20,Central
+100655,70,74,Cap,Apparel,1,46.36,2026-06-30,South
+100656,24,28,Sneakers,Apparel,10,101.73,2026-06-18,Central
+100657,115,36,Keyboard,Electronics,7,339.63,2026-05-09,East
+100658,66,29,Sneakers,Apparel,1,154.39,2026-05-14,Central
+100659,107,55,Remote Car,Toys,7,228.39,2026-06-08,East
+100660,115,60,Building Blocks,Toys,9,140.05,2026-06-27,South
+100661,50,68,Building Blocks,Toys,4,229.82,2026-04-20,North
+100662,42,52,Sugar 1kg,Grocery,3,346.0,2026-06-24,North
+100663,65,32,Running Shoes,Sports,10,53.67,2026-06-30,West
+100664,76,65,Smartphone,Electronics,6,33.12,2026-05-08,Central
+100665,57,19,Monitor,Electronics,4,90.65,2026-07-08,East
+100666,41,70,Fiction Novel,Books,5,368.86,2026-07-06,West
+100667,129,36,Monitor,Electronics,2,5.41,2026-06-28,North
+100668,122,25,Remote Car,Toys,4,169.22,2026-06-10,North
+100669,9,67,Laptop,Electronics,10,159.49,2026-04-26,West
+100670,142,26,Fiction Novel,Books,1,302.4,2026-04-16,West
+100671,15,22,Monitor,Electronics,2,42.94,2026-06-21,Central
+100672,99,60,Remote Car,Toys,2,492.37,2026-04-14,West
+100673,7,26,Table Lamp,Home,9,185.52,2026-06-11,West
+100674,94,77,Laptop,Electronics,8,248.3,2026-05-27,South
+100675,9,80,Cricket Bat,Sports,1,364.87,2026-07-09,North
+100676,87,36,Fiction Novel,Books,3,18.29,2026-06-29,North
+100677,105,31,Wheat Flour 5kg,Grocery,7,197.09,2026-05-29,South
+100678,85,27,Bed Sheet Set,Home,6,381.95,2026-07-03,Central
+100679,138,64,Cap,Apparel,7,464.48,2026-04-29,Central
+100680,36,21,T-Shirt,Apparel,3,52.2,2026-07-11,North
+100681,106,79,Remote Car,Toys,8,297.16,2026-06-26,West
+100682,39,40,Tea 250g,Grocery,7,143.89,2026-05-05,North
+100683,42,51,Smartphone,Electronics,9,381.16,2026-04-27,South
+100684,119,68,Building Blocks,Toys,10,101.44,2026-06-29,West
+100685,73,28,Sneakers,Apparel,5,60.5,2026-06-10,North
+100686,78,28,Vacuum Cleaner,Home,1,477.28,2026-07-03,North
+100687,54,63,Cooking Oil 1L,Grocery,4,449.63,2026-06-20,Central
+100688,119,36,Table Lamp,Home,2,280.33,2026-04-20,North
+100689,121,56,Jeans,Apparel,9,238.92,2026-06-16,North
+100690,63,35,Biography,Books,10,23.47,2026-05-23,East
+100691,16,69,Tea 250g,Grocery,4,284.83,2026-07-04,North
+100692,24,61,Laptop,Electronics,3,241.16,2026-07-04,North
+100693,35,49,Yoga Mat,Sports,2,382.89,2026-07-06,South
+100694,141,78,Cookbook,Books,4,322.62,2026-06-29,East
+100695,106,52,Action Figure,Toys,9,244.32,2026-05-21,East
+100696,144,24,Blender,Home,7,21.64,2026-06-12,West
+100697,15,28,Smartphone,Electronics,2,321.17,2026-07-02,North
+100698,6,23,Building Blocks,Toys,2,179.61,2026-06-04,East
+100699,87,52,Action Figure,Toys,5,246.06,2026-05-07,North
+100700,144,49,Cookbook,Books,9,18.11,2026-05-04,East
+100701,48,46,Keyboard,Electronics,3,499.71,2026-05-30,North
+100702,139,21,Yoga Mat,Sports,3,301.81,2026-07-07,North
+100703,141,68,T-Shirt,Apparel,10,275.3,2026-07-01,West
+100704,73,22,Puzzle Set,Toys,2,55.38,2026-06-15,West
+100705,47,38,Laptop,Electronics,1,219.85,2026-05-01,West
+100706,83,56,Building Blocks,Toys,3,206.22,2026-04-30,Central
+100707,76,54,Keyboard,Electronics,3,472.35,2026-04-23,East
+100708,12,33,Sugar 1kg,Grocery,5,178.92,2026-07-09,South
+100709,133,68,Jacket,Apparel,3,262.78,2026-05-22,North
+100710,57,27,Sneakers,Apparel,2,253.98,2026-04-29,North
+100711,120,26,Table Lamp,Home,6,388.06,2026-04-28,South
+100712,79,25,Cap,Apparel,9,167.83,2026-07-09,North
+100713,54,53,Wheat Flour 5kg,Grocery,6,242.9,2026-06-15,East
+100714,130,38,Building Blocks,Toys,2,294.65,2026-05-12,South
+100715,48,61,Biography,Books,4,348.55,2026-06-30,South
+100716,56,45,Remote Car,Toys,1,22.97,2026-06-29,Central
+100717,25,40,Children Story,Books,6,215.05,2026-07-10,West
+100718,79,46,Monitor,Electronics,3,146.94,2026-04-20,Central
+100719,139,59,Keyboard,Electronics,6,105.33,2026-05-29,East
+100720,141,77,Board Game,Toys,6,137.91,2026-05-23,East
+100721,105,33,Fiction Novel,Books,10,19.03,2026-06-06,South
+100722,128,22,Running Shoes,Sports,8,347.52,2026-04-19,North
+100723,11,51,Table Lamp,Home,9,264.09,2026-04-26,East
+100724,123,69,Fiction Novel,Books,5,129.6,2026-04-23,East
+100725,16,67,Biography,Books,7,71.32,2026-05-07,East
+100726,71,36,Bed Sheet Set,Home,7,311.92,2026-07-07,South
+100727,9,22,Monitor,Electronics,9,431.08,2026-05-08,East
+100728,17,43,Jeans,Apparel,4,266.69,2026-05-13,North
+100729,132,61,Building Blocks,Toys,10,411.7,2026-04-24,West
+100730,136,80,Blender,Home,5,42.59,2026-05-22,South
+100731,50,45,Wheat Flour 5kg,Grocery,4,8.51,2026-04-13,East
+100732,115,29,Remote Car,Toys,1,185.36,2026-06-18,North
+100733,51,19,Keyboard,Electronics,7,379.49,2026-06-28,South
+100734,6,61,Cap,Apparel,9,5.49,2026-04-29,East
+100735,149,57,Laptop,Electronics,8,469.09,2026-06-27,North
+100736,12,67,Fiction Novel,Books,3,395.83,2026-07-10,East
+100737,44,64,T-Shirt,Apparel,8,397.55,2026-06-07,North
+100738,73,37,Remote Car,Toys,8,222.41,2026-06-14,Central
+100739,83,47,Bed Sheet Set,Home,5,278.57,2026-05-01,West
+100740,65,75,Curtains,Home,2,284.33,2026-04-28,Central
+100741,106,23,Wheat Flour 5kg,Grocery,9,283.68,2026-06-11,East
+100742,33,60,Building Blocks,Toys,4,108.28,2026-05-05,West
+100743,89,80,Puzzle Set,Toys,1,428.7,2026-06-15,East
+100744,86,69,Remote Car,Toys,3,380.36,2026-06-30,West
+100745,129,74,Jeans,Apparel,5,287.4,2026-06-04,South
+100746,146,63,Monitor,Electronics,1,250.8,2026-05-14,East
+100747,103,47,Curtains,Home,3,479.74,2026-05-17,West
+100748,37,79,Building Blocks,Toys,5,378.91,2026-04-14,Central
+100749,26,22,Self-Help Guide,Books,6,383.86,2026-04-26,East
+100750,127,24,Table Lamp,Home,6,255.45,2026-04-24,South
+100751,17,76,Biography,Books,2,419.62,2026-05-11,Central
+100752,147,19,Bed Sheet Set,Home,1,86.37,2026-07-07,East
+100753,120,56,Action Figure,Toys,3,298.13,2026-06-15,Central
+100754,52,73,Cooking Oil 1L,Grocery,8,443.51,2026-06-14,East
+100755,50,59,Vacuum Cleaner,Home,5,242.64,2026-06-29,Central
+100756,37,71,Fiction Novel,Books,5,278.83,2026-07-01,Central
+100757,78,35,Cooking Oil 1L,Grocery,3,400.56,2026-06-28,Central
+100758,77,57,Bed Sheet Set,Home,5,356.98,2026-04-19,East
+100759,136,73,Puzzle Set,Toys,2,486.81,2026-07-05,South
+100760,3,48,Dumbbell Set,Sports,6,156.85,2026-04-25,Central
+100761,22,32,Sugar 1kg,Grocery,4,225.64,2026-04-13,South
+100762,22,69,Jacket,Apparel,5,373.91,2026-06-07,South
+100763,115,57,Rice 5kg,Grocery,8,203.84,2026-07-07,East
+100764,135,68,Yoga Mat,Sports,10,244.69,2026-04-20,South
+100765,44,46,Dumbbell Set,Sports,9,167.4,2026-06-07,South
+100766,40,20,Football,Sports,5,435.38,2026-07-04,Central
+100767,143,33,Running Shoes,Sports,5,146.98,2026-06-14,South
+100768,149,31,Laptop,Electronics,5,6.98,2026-05-27,Central
+100769,37,56,Blender,Home,2,116.76,2026-06-19,South
+100770,78,56,Remote Car,Toys,1,303.27,2026-06-12,Central
+100771,55,40,Action Figure,Toys,2,163.69,2026-06-02,South
+100772,37,35,Biography,Books,8,418.58,2026-05-17,East
+100773,85,66,Sneakers,Apparel,9,337.86,2026-06-11,Central
+100774,31,24,Building Blocks,Toys,8,301.43,2026-06-24,Central
+100775,89,37,Football,Sports,1,411.95,2026-05-30,North
+100776,76,51,Cooking Oil 1L,Grocery,7,19.95,2026-04-30,South
+100777,27,45,Keyboard,Electronics,1,379.16,2026-05-13,South
+100778,41,33,Jeans,Apparel,5,152.18,2026-06-06,Central
+100779,47,52,Cookbook,Books,3,162.24,2026-04-21,Central
+100780,134,44,Headphones,Electronics,7,33.36,2026-06-27,Central
+100781,137,48,Cooking Oil 1L,Grocery,9,341.33,2026-04-20,South
+100782,51,31,Cooking Oil 1L,Grocery,4,193.1,2026-06-04,North
+100783,54,71,Headphones,Electronics,7,151.65,2026-04-23,North
+100784,118,73,Cap,Apparel,4,287.9,2026-05-01,South
+100785,9,21,Jeans,Apparel,8,89.65,2026-04-24,Central
+100786,14,29,Sneakers,Apparel,8,177.27,2026-05-29,North
+100787,93,40,Cap,Apparel,4,24.26,2026-05-18,South
+100788,119,52,Action Figure,Toys,3,214.67,2026-07-03,West
+100789,8,48,Cooking Oil 1L,Grocery,1,217.86,2026-05-19,West
+100790,64,54,Fiction Novel,Books,10,35.11,2026-06-20,West
+100791,50,33,Laptop,Electronics,7,222.32,2026-05-13,Central
+100792,28,65,Dumbbell Set,Sports,10,378.41,2026-04-24,Central
+100793,125,42,Children Story,Books,8,401.89,2026-04-22,Central
+100794,25,58,Biography,Books,6,426.26,2026-05-30,East
+100795,123,67,Wheat Flour 5kg,Grocery,8,481.13,2026-05-07,West
+100796,16,65,Wheat Flour 5kg,Grocery,6,453.92,2026-05-09,Central
+100797,87,74,Bed Sheet Set,Home,2,487.61,2026-05-13,South
+100798,144,68,Wheat Flour 5kg,Grocery,8,109.54,2026-05-07,East
+100799,129,68,Blender,Home,6,49.62,2026-07-09,North
+100800,130,73,Yoga Mat,Sports,8,104.13,2026-06-19,South
+100801,77,65,Fiction Novel,Books,5,376.9,2026-05-06,West
+100802,73,34,Vacuum Cleaner,Home,3,464.28,2026-06-11,South
+100803,149,48,Rice 5kg,Grocery,4,48.75,2026-06-28,South
+100804,64,67,Tea 250g,Grocery,9,171.81,2026-07-06,East
+100805,95,59,Sugar 1kg,Grocery,10,480.82,2026-06-15,East
+100806,71,67,Action Figure,Toys,4,353.71,2026-04-29,East
+100807,114,24,Building Blocks,Toys,10,47.06,2026-04-30,East
+100808,63,32,Yoga Mat,Sports,4,464.29,2026-04-19,East
+100809,20,76,Tea 250g,Grocery,4,350.58,2026-05-25,North
+100810,2,19,Sugar 1kg,Grocery,9,283.35,2026-06-12,North
+100811,98,48,Monitor,Electronics,8,210.56,2026-05-24,North
+100812,41,31,Rice 5kg,Grocery,1,93.21,2026-07-10,South
+100813,24,46,Rice 5kg,Grocery,7,316.64,2026-07-07,West
+100814,141,53,Cookbook,Books,9,284.22,2026-05-01,North
+100815,65,37,Rice 5kg,Grocery,4,216.77,2026-05-08,North
+100816,121,70,Rice 5kg,Grocery,7,315.74,2026-05-11,West
+100817,5,52,Headphones,Electronics,8,274.77,2026-05-22,South
+100818,121,76,Rice 5kg,Grocery,7,240.58,2026-06-12,West
+100819,63,53,Sneakers,Apparel,5,148.7,2026-05-02,North
+100820,148,20,Table Lamp,Home,8,145.07,2026-05-11,West
+100821,97,50,Sneakers,Apparel,7,306.02,2026-04-25,North
+100822,57,64,Children Story,Books,7,121.95,2026-05-27,West
+100823,64,49,Smartphone,Electronics,3,186.54,2026-05-25,Central
+100824,40,31,Jacket,Apparel,4,221.58,2026-05-18,Central
+100825,13,19,Action Figure,Toys,5,18.97,2026-06-02,Central
+100826,34,77,Building Blocks,Toys,6,284.08,2026-06-11,South
+100827,94,60,Smartphone,Electronics,5,188.46,2026-06-27,Central
+100828,123,25,Rice 5kg,Grocery,6,209.09,2026-07-01,Central
+100829,143,27,Rice 5kg,Grocery,1,212.2,2026-06-27,South
+100830,71,62,Football,Sports,9,487.35,2026-04-20,East
+100831,149,23,Rice 5kg,Grocery,9,464.82,2026-05-20,East
+100832,127,59,Wheat Flour 5kg,Grocery,5,263.97,2026-06-29,East
+100833,94,64,Running Shoes,Sports,4,203.03,2026-04-17,Central
+100834,65,27,Headphones,Electronics,8,353.91,2026-06-24,Central
+100835,57,49,Wheat Flour 5kg,Grocery,7,407.39,2026-07-02,East
+100836,104,69,Biography,Books,2,239.89,2026-05-23,East
+100837,58,52,Running Shoes,Sports,4,155.93,2026-06-16,East
+100838,59,59,Curtains,Home,8,112.83,2026-05-23,East
+100839,52,35,Children Story,Books,10,107.64,2026-06-26,South
+100840,113,70,Vacuum Cleaner,Home,1,455.42,2026-05-24,North
+100841,88,32,Puzzle Set,Toys,6,22.83,2026-05-01,West
+100842,68,39,Blender,Home,3,251.36,2026-06-18,West
+100843,11,76,Cricket Bat,Sports,2,99.49,2026-06-09,South
+100844,32,73,Board Game,Toys,4,50.11,2026-06-25,South
+100845,45,25,Children Story,Books,5,479.72,2026-04-25,West
+100846,17,22,Self-Help Guide,Books,1,494.59,2026-05-08,East
+100847,16,21,Keyboard,Electronics,4,161.19,2026-05-12,East
+100848,149,35,Laptop,Electronics,10,49.73,2026-05-10,South
+100849,24,29,Jacket,Apparel,5,75.95,2026-05-13,West
+100850,149,50,Biography,Books,8,42.8,2026-06-28,North
+100851,9,59,Remote Car,Toys,2,249.27,2026-04-21,Central
+100852,90,45,Remote Car,Toys,1,120.94,2026-07-04,East
+100853,11,45,Smartphone,Electronics,3,236.04,2026-06-22,North
+100854,133,79,Biography,Books,6,44.94,2026-04-13,East
+100855,36,33,Yoga Mat,Sports,1,52.14,2026-07-11,Central
+100856,20,29,Table Lamp,Home,7,181.77,2026-06-11,West
+100857,37,36,Children Story,Books,6,96.15,2026-06-04,North
+100858,62,28,Table Lamp,Home,3,135.57,2026-06-28,West
+100859,140,52,Fiction Novel,Books,1,284.75,2026-06-24,South
+100860,122,46,Table Lamp,Home,10,362.03,2026-06-19,North
+100861,30,44,Cookbook,Books,4,451.67,2026-04-14,West
+100862,66,59,Yoga Mat,Sports,7,242.62,2026-04-17,West
+100863,77,29,Board Game,Toys,4,321.99,2026-06-06,South
+100864,10,42,Curtains,Home,7,424.18,2026-06-30,South
+100865,124,74,Vacuum Cleaner,Home,5,377.98,2026-07-08,West
+100866,113,48,Monitor,Electronics,6,124.54,2026-04-19,South
+100867,56,23,Jeans,Apparel,8,475.05,2026-06-11,North
+100868,74,46,Building Blocks,Toys,7,425.58,2026-05-23,Central
+100869,144,25,Cooking Oil 1L,Grocery,4,401.04,2026-06-14,East
+100870,113,28,Self-Help Guide,Books,5,63.79,2026-05-09,East
+100871,43,64,Monitor,Electronics,7,455.49,2026-05-13,Central
+100872,61,58,Sugar 1kg,Grocery,7,91.54,2026-06-06,East
+100873,61,45,Laptop,Electronics,7,289.12,2026-04-29,North
+100874,26,41,Tea 250g,Grocery,4,365.99,2026-06-01,South
+100875,82,73,Smartphone,Electronics,10,271.94,2026-05-30,North
+100876,101,29,Building Blocks,Toys,5,383.58,2026-07-05,North
+100877,28,27,Board Game,Toys,3,164.99,2026-06-02,South
+100878,51,61,Building Blocks,Toys,6,151.04,2026-05-17,Central
+100879,84,47,Action Figure,Toys,4,454.17,2026-06-02,West
+100880,8,63,Keyboard,Electronics,6,261.7,2026-05-08,Central
+100881,125,74,Jeans,Apparel,8,252.66,2026-05-17,South
+100882,131,55,Yoga Mat,Sports,4,162.4,2026-06-17,Central
+100883,143,52,Bed Sheet Set,Home,8,444.08,2026-05-09,East
+100884,92,27,Jacket,Apparel,1,242.24,2026-04-13,East
+100885,137,58,Table Lamp,Home,8,315.27,2026-05-26,North
+100886,22,50,T-Shirt,Apparel,4,254.01,2026-05-27,North
+100887,107,28,Keyboard,Electronics,8,198.29,2026-05-04,North
+100888,8,42,Table Lamp,Home,6,131.33,2026-07-08,East
+100889,104,67,Laptop,Electronics,5,210.76,2026-07-03,Central
+100890,50,45,Wheat Flour 5kg,Grocery,5,292.53,2026-05-24,East
+100891,137,20,Laptop,Electronics,1,228.21,2026-06-05,South
+100892,96,35,Sugar 1kg,Grocery,6,201.2,2026-05-25,Central
+100893,38,62,Sugar 1kg,Grocery,1,205.06,2026-07-09,South
+100894,133,78,Table Lamp,Home,3,497.86,2026-05-31,West
+100895,119,26,Cooking Oil 1L,Grocery,6,307.82,2026-05-08,East
+100896,102,74,Children Story,Books,2,68.06,2026-05-14,West
+100897,73,48,Self-Help Guide,Books,10,404.38,2026-06-10,West
+100898,26,22,Keyboard,Electronics,10,44.98,2026-06-29,East
+100899,83,56,Sneakers,Apparel,9,143.5,2026-04-13,Central
+100900,15,73,Curtains,Home,7,55.67,2026-07-01,North
+100901,121,71,Remote Car,Toys,2,309.14,2026-07-05,North
+100902,35,29,Running Shoes,Sports,7,227.16,2026-05-05,North
+100903,105,33,Yoga Mat,Sports,4,227.43,2026-05-04,South
+100904,13,29,Headphones,Electronics,1,40.23,2026-05-21,West
+100905,103,47,Tea 250g,Grocery,2,11.98,2026-06-18,West
+100906,124,31,Jacket,Apparel,6,303.59,2026-06-28,Central
+100907,84,43,Fiction Novel,Books,3,488.22,2026-04-16,West
+100908,60,66,Headphones,Electronics,8,90.08,2026-05-07,North
+100909,131,47,Vacuum Cleaner,Home,6,329.38,2026-04-30,West
+100910,21,48,Running Shoes,Sports,5,360.41,2026-04-28,East
+100911,129,37,Jeans,Apparel,1,101.91,2026-05-31,West
+100912,43,27,Yoga Mat,Sports,2,267.72,2026-06-11,North
+100913,11,71,Keyboard,Electronics,1,235.26,2026-05-12,East
+100914,87,78,Children Story,Books,8,145.15,2026-06-16,Central
+100915,103,62,Curtains,Home,6,214.34,2026-04-19,East
+100916,5,65,Football,Sports,6,241.86,2026-05-01,Central
+100917,130,23,Keyboard,Electronics,3,25.82,2026-05-09,East
+100918,135,36,Cap,Apparel,6,8.64,2026-04-25,West
+100919,93,67,Cookbook,Books,2,448.82,2026-06-30,Central
+100920,150,31,Tea 250g,Grocery,6,304.35,2026-04-21,Central
+100921,10,30,Rice 5kg,Grocery,1,297.0,2026-06-18,East
+100922,32,46,Football,Sports,2,268.86,2026-06-05,East
+100923,71,33,Sneakers,Apparel,8,498.67,2026-04-29,South
+100924,31,25,Sneakers,Apparel,4,175.41,2026-07-10,East
+100925,95,19,Running Shoes,Sports,6,400.03,2026-07-10,South
+100926,43,18,Sugar 1kg,Grocery,5,467.7,2026-04-29,West
+100927,129,65,Dumbbell Set,Sports,4,413.0,2026-07-10,Central
+100928,103,21,Blender,Home,9,277.73,2026-05-17,South
+100929,112,41,T-Shirt,Apparel,9,460.58,2026-07-10,Central
+100930,49,22,Monitor,Electronics,9,420.92,2026-04-18,East
+100931,3,78,Building Blocks,Toys,1,258.08,2026-06-18,East
+100932,3,25,Running Shoes,Sports,7,120.98,2026-06-30,East
+100933,143,80,Table Lamp,Home,8,439.2,2026-06-11,West
+100934,84,29,Bed Sheet Set,Home,10,329.7,2026-04-28,North
+100935,134,33,Building Blocks,Toys,7,476.34,2026-05-28,East
+100936,95,64,Sneakers,Apparel,8,273.22,2026-05-29,South
+100937,147,80,Self-Help Guide,Books,8,63.47,2026-04-22,South
+100938,66,27,Table Lamp,Home,8,145.58,2026-05-20,East
+100939,77,23,Fiction Novel,Books,2,297.32,2026-06-05,South
+100940,110,30,Wheat Flour 5kg,Grocery,8,17.97,2026-05-07,Central
+100941,49,36,Biography,Books,3,238.44,2026-05-03,North
+100942,76,37,Football,Sports,6,361.47,2026-04-20,North
+100943,31,25,Wheat Flour 5kg,Grocery,8,261.87,2026-05-24,South
+100944,83,45,Building Blocks,Toys,7,379.48,2026-06-09,North
+100945,117,60,T-Shirt,Apparel,8,374.57,2026-04-26,East
+100946,116,47,Headphones,Electronics,10,460.01,2026-06-17,East
+100947,132,65,Vacuum Cleaner,Home,2,188.78,2026-06-08,West
+100948,34,27,Monitor,Electronics,7,388.74,2026-05-06,South
+100949,3,36,Biography,Books,1,257.78,2026-04-18,South
+100950,78,56,Sneakers,Apparel,3,298.14,2026-06-25,South
+100951,29,53,Cooking Oil 1L,Grocery,2,122.25,2026-05-24,South
+100952,121,74,Keyboard,Electronics,9,189.14,2026-06-14,Central
+100953,86,68,Football,Sports,9,121.96,2026-07-11,South
+100954,69,20,Jeans,Apparel,3,439.57,2026-06-14,South
+100955,17,74,Board Game,Toys,5,193.77,2026-05-22,East
+100956,111,19,Vacuum Cleaner,Home,2,486.96,2026-05-23,Central
+100957,100,38,Action Figure,Toys,6,170.47,2026-04-22,West
+100958,47,20,Sugar 1kg,Grocery,8,213.35,2026-05-20,Central
+100959,50,31,Puzzle Set,Toys,10,91.58,2026-06-09,Central
+100960,55,59,Wheat Flour 5kg,Grocery,10,121.56,2026-06-27,Central
+100961,42,19,Keyboard,Electronics,7,25.05,2026-04-19,Central
+100962,56,51,Blender,Home,9,415.11,2026-05-14,South
+100963,69,73,Cap,Apparel,7,396.25,2026-06-01,West
+100964,93,35,Cooking Oil 1L,Grocery,4,60.49,2026-04-25,West
+100965,81,80,Yoga Mat,Sports,6,425.96,2026-05-04,South
+100966,1,35,Self-Help Guide,Books,1,242.06,2026-07-02,South
+100967,129,23,Headphones,Electronics,8,14.33,2026-06-22,West
+100968,119,47,Table Lamp,Home,1,201.75,2026-05-17,North
+100969,29,42,Football,Sports,8,164.09,2026-04-25,West
+100970,129,73,Action Figure,Toys,10,61.56,2026-05-26,North
+100971,65,72,Cooking Oil 1L,Grocery,3,382.78,2026-05-14,Central
+100972,82,44,Sugar 1kg,Grocery,10,426.03,2026-07-04,West
+100973,84,20,Sneakers,Apparel,8,342.29,2026-07-09,Central
+100974,102,66,Tea 250g,Grocery,7,328.72,2026-05-23,South
+100975,76,25,Biography,Books,1,334.78,2026-05-27,East
+100976,16,41,Self-Help Guide,Books,10,19.67,2026-06-29,North
+100977,75,27,Cap,Apparel,4,141.06,2026-05-11,West
+100978,19,63,Cookbook,Books,5,39.89,2026-06-19,South
+100979,1,47,Table Lamp,Home,7,128.94,2026-06-20,North
+100980,78,63,Running Shoes,Sports,4,353.35,2026-05-03,North
+100981,37,18,Board Game,Toys,3,407.7,2026-04-13,North
+100982,148,65,Wheat Flour 5kg,Grocery,3,279.11,2026-05-13,North
+100983,46,23,Biography,Books,9,85.56,2026-05-27,West
+100984,127,30,Jacket,Apparel,4,44.14,2026-04-26,Central
+100985,12,60,Football,Sports,7,396.35,2026-05-19,Central
+100986,102,60,Dumbbell Set,Sports,6,255.35,2026-04-14,West
+100987,97,29,Cap,Apparel,9,121.55,2026-07-05,Central
+100988,6,30,Curtains,Home,5,489.13,2026-05-07,South
+100989,28,75,Biography,Books,4,201.7,2026-06-22,East
+100990,97,80,Remote Car,Toys,4,351.46,2026-04-19,West
+100991,129,74,Yoga Mat,Sports,3,57.66,2026-04-18,North
+100992,65,37,Fiction Novel,Books,1,236.17,2026-04-25,West
+100993,44,54,Yoga Mat,Sports,2,276.91,2026-05-23,East
+100994,43,31,Table Lamp,Home,7,321.1,2026-05-26,Central
+100995,17,57,Children Story,Books,7,425.48,2026-05-27,Central
+100996,27,34,Jacket,Apparel,4,226.36,2026-06-24,South
+100997,41,62,Remote Car,Toys,7,31.25,2026-05-24,Central
+100998,26,29,T-Shirt,Apparel,10,104.33,2026-05-10,South
+100999,72,45,Laptop,Electronics,1,140.11,2026-07-10,East
+101000,29,31,Self-Help Guide,Books,8,234.53,2026-04-20,South

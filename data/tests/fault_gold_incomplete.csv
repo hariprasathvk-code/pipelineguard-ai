@@ -1,0 +1,6 @@
+order_id,customer_id,customer_name,customer_age,product,category,quantity,unit_price,total_amount,order_date,region
+500401,109,Customer_0109,20,Headphones,Electronics,2,367.59,735.18,2026-04-20,South
+500402,113,Customer_0113,67,Children Story,Books,2,116.25,232.5,2026-05-06,West
+500403,143,Customer_0143,46,Smartphone,Electronics,7,395.57,2768.99,2026-06-17,West
+500404,110,Customer_0110,38,Self-Help Guide,Books,4,17.06,,2026-06-21,West
+500405,122,Customer_0122,57,Biography,Books,7,151.22,1058.54,2026-05-12,Central

@@ -1,0 +1,38 @@
+# Environment variables - NEVER commit API keys
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# DuckDB files
+*.duckdb
+*.db
+
+# Logs
+logs/
+*.log
+
+# Validation reports (auto generated)
+validation/reports/
+
+# Dashboard exports (auto generated)
+dashboard/exports/
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

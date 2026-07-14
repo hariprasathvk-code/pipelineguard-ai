@@ -1,0 +1,9 @@
+# Minimal deps for pipeline/dags/pipeline_dag.py -- only what stage1/2/3
+# and validation/rules/rules.py actually import. Deliberately excludes
+# langchain/groq/google-genai: the AI narrative layer isn't invoked from
+# inside Airflow tasks, so pulling those in here just risks dependency
+# conflicts with Airflow's own pinned versions for no benefit.
+duckdb==1.4.3
+pandas==2.3.3
+numpy==2.2.6
+great-expectations==1.18.2
