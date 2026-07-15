@@ -80,4 +80,6 @@ def run(source_csv=DEFAULT_SOURCE, reference_date=None, customers_csv=None, dash
 
 if __name__ == "__main__":
     source = sys.argv[1] if len(sys.argv) > 1 else DEFAULT_SOURCE
-    run(source)
+    customers = sys.argv[2] if len(sys.argv) > 2 else None
+    export = sys.argv[3] if len(sys.argv) > 3 else None
+    run(source, customers_csv=customers, dashboard_export=export)
