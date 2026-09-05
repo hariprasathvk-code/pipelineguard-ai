@@ -155,6 +155,11 @@ class TestRule4RowCountThreshold:
         result = rule_4_row_count_threshold(batch)
         assert result["success"] is False
 
+    def test_fails_with_source_path_recorded(self, low_row_count_df):
+        batch = _get_batch(low_row_count_df, "t4sp")
+        result = rule_4_row_count_threshold(batch, source_path="data/tests/fault_low_row_count.csv")
+        assert result["success"] is False
+        assert result["details"]["source_path"] == "data/tests/fault_low_row_count.csv"
 
 class TestRule5FormatCheck:
     def test_passes_on_golden(self, golden_df):
