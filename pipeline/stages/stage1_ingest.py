@@ -57,7 +57,7 @@ def write_report(rule_results, source_csv):
 
 def run(source_csv=DEFAULT_SOURCE):
     df = ingest(source_csv)
-    rule_results = run_bronze_validation(df)
+    rule_results = run_bronze_validation(df, source_path=source_csv)
     report_path, report = write_report(rule_results, source_csv)
 
     print(f"Bronze ingestion: {len(df)} rows loaded from {source_csv}")

@@ -7,7 +7,7 @@ fixtures are the known-fault anchors.
 """
 
 import os
-from datetime import date
+from datetime import date, timedelta
 
 import pandas as pd
 import pytest
@@ -273,6 +273,23 @@ class TestRule12FreshnessCheck:
         result = rule_12_freshness_check(row, reference_date=FIXTURE_REFERENCE_DATE)
         assert result["success"] is False
         assert "order_date" in result["details"]
+        assert result["details"]["order_date"]["diagnostics"][0]["direction"] == "stale"
+
+    def test_fails_on_future_dated_order_date(self, golden_gold_df):
+        df = golden_gold_df.copy()
+        # 30 days beyond the reference date — forward-dated records are still
+        # a freshness violation (the pipeline shouldn't be receiving them).
+        df.loc[df.index[0], "order_date"] = str(FIXTURE_REFERENCE_DATE + timedelta(days=30))
+        result = rule_12_freshness_check(df, reference_date=FIXTURE_REFERENCE_DATE)
+        assert result["success"] is False
+        assert result["details"]["order_date"]["diagnostics"][0]["direction"] == "future"
+
+    def test_fails_on_unparseable_order_date(self, golden_gold_df):
+        df = golden_gold_df.copy()
+        df.loc[df.index[0], "order_date"] = "not-a-date"
+        result = rule_12_freshness_check(df, reference_date=FIXTURE_REFERENCE_DATE)
+        assert result["success"] is False
+        assert result["details"]["order_date"]["diagnostics"][0]["direction"] == "unparseable"
 
 
 class TestRunGoldValidation:

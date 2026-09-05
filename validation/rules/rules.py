@@ -102,11 +102,28 @@ def rule_3_type_validation(df):
     return _rule(3, "type_validation", "bronze", "data_type_error", not failures, failures)
 
 
-def rule_4_row_count_threshold(batch):
-    """Rule 4 — batch must contain at least MIN_ROW_COUNT rows."""
+def rule_4_row_count_threshold(batch, source_path=None):
+    """Rule 4 — batch must contain at least MIN_ROW_COUNT rows.
+
+    On failure the details carry enough context for a fix narrative to
+    reason about the *actual* shortfall (expected vs actual count, how many
+    rows are missing, which source produced the sparse batch) instead of
+    guessing at storage-layer causes.
+    """
     exp = gx.expectations.ExpectTableRowCountToBeBetween(min_value=MIN_ROW_COUNT)
     result = batch.validate(exp)
-    return _rule(4, "row_count_threshold", "bronze", "lineage_break", result.success, result.result)
+
+    details = dict(result.result)  # keep GE's original {'observed_value': N}
+    actual = result.result.get("observed_value")
+    details["expected_count"] = MIN_ROW_COUNT
+    details["expected_comparison"] = f"row_count >= {MIN_ROW_COUNT} (configured minimum)"
+    details["actual_count"] = actual
+    if actual is not None:
+        details["rows_missing"] = max(MIN_ROW_COUNT - actual, 0)
+    if source_path is not None:
+        details["source_path"] = str(source_path)
+
+    return _rule(4, "row_count_threshold", "bronze", "lineage_break", result.success, details)
 
 
 def rule_5_format_check(batch):
@@ -118,14 +135,18 @@ def rule_5_format_check(batch):
     return _rule(5, "format_check", "bronze", "data_type_error", result.success, result.result)
 
 
-def run_bronze_validation(df):
-    """Runs all 5 Bronze rules against a DataFrame, returns a list of rule results."""
+def run_bronze_validation(df, source_path=None):
+    """Runs all 5 Bronze rules against a DataFrame, returns a list of rule results.
+
+    source_path (when the caller knows it) is threaded into rule 4 so a
+    low-row-count failure names the source that produced the sparse batch.
+    """
     batch = _get_batch(df, "bronze")
     return [
         rule_1_null_check(batch),
         rule_2_schema_existence(batch),
         rule_3_type_validation(df),
-        rule_4_row_count_threshold(batch),
+        rule_4_row_count_threshold(batch, source_path=source_path),
         rule_5_format_check(batch),
     ]
 
@@ -235,9 +256,30 @@ def rule_12_freshness_check(df, reference_date=None):
     bad = age_days.isna() | (age_days > FRESHNESS_THRESHOLD_DAYS) | (age_days < 0)
     failures = {}
     if bad.any():
+        # Per-row reasoning so a fix narrative knows *why* each date failed
+        # (too old vs. dated in the future vs. unparseable) instead of
+        # guessing at the direction from a bare value.
+        diagnostics = []
+        for idx in df.index[bad]:
+            a = age_days.loc[idx]
+            if pd.isna(a):
+                direction, days_ago = "unparseable", None
+            elif a < 0:
+                direction, days_ago = "future", int(a)
+            else:
+                direction, days_ago = "stale", int(a)
+            diagnostics.append({
+                "row": int(idx),
+                "value": df.loc[idx, "order_date"],
+                "days_ago": days_ago,
+                "direction": direction,
+            })
         failures["order_date"] = {
             "bad_rows": df.index[bad].tolist(),
             "bad_values": df.loc[bad, "order_date"].tolist(),
+            "threshold_days": FRESHNESS_THRESHOLD_DAYS,
+            "reference_date": str(reference_date),
+            "diagnostics": diagnostics,
         }
     return _rule(12, "freshness_check", "gold", "lineage_break", not failures, failures)
 
