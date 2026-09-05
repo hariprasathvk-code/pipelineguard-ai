@@ -65,7 +65,7 @@ def build_export(source_csv, run_label, reference_date=None, customers_csv=None,
     customers_csv = customers_csv or CUSTOMERS_CSV
 
     bronze_df = stage1_ingest.ingest(source_csv)
-    bronze_results = run_bronze_validation(bronze_df)
+    bronze_results = run_bronze_validation(bronze_df, source_path=source_csv)
     all_results = list(bronze_results)
 
     # A Bronze schema fault (e.g. a missing column) can make the Silver
