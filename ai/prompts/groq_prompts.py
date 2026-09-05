@@ -14,9 +14,16 @@ import time
 from dotenv import load_dotenv
 from groq import Groq
 
+from ai.prompts.ai_input import ai_safe_rule_result
+
 load_dotenv()
 
-MODEL = "llama-3.3-70b-versatile"
+# llama-3.3-70b-versatile (the proposal's pick) is now 404 for this
+# account. qwen/qwen3.8-27b is confirmed live via the Groq models API and
+# returns clean single-line JSON in ~0.5s with no <think> preamble.
+# Override with GROQ_MODEL; compound_chain.py reads the same var.
+DEFAULT_GROQ_MODEL = "qwen/qwen3.8-27b"
+MODEL = os.getenv("GROQ_MODEL") or DEFAULT_GROQ_MODEL
 
 _client = None
 
@@ -51,6 +58,7 @@ def classify_fault(rule_result):
     if rule_result["success"]:
         raise ValueError("classify_fault expects a failed rule result")
 
+    rule_result = ai_safe_rule_result(rule_result)
     prompt = CLASSIFY_PROMPT_TEMPLATE.format(
         rule_id=rule_result["rule_id"],
         rule_name=rule_result["name"],

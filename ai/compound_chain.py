@@ -19,12 +19,21 @@ from langchain_core.prompts import ChatPromptTemplate
 from langchain_google_genai import ChatGoogleGenerativeAI
 from langchain_groq import ChatGroq
 
+from ai.prompts.ai_input import ai_safe_rule_result
+
 load_dotenv()
 
-GROQ_MODEL = "llama-3.3-70b-versatile"
+# Kept in sync with ai/prompts/groq_prompts.py -- both read GROQ_MODEL.
+# llama-3.3-70b-versatile (the proposal's pick) is now 404 for this
+# account; qwen/qwen3.8-27b is confirmed live via the Groq models API.
+DEFAULT_GROQ_MODEL = "qwen/qwen3.8-27b"
+GROQ_MODEL = os.getenv("GROQ_MODEL") or DEFAULT_GROQ_MODEL
 # 'gemini-2.5-flash' pinned in the proposal is blocked for new API keys;
-# this alias resolves to Google's current default Flash model.
-GEMINI_MODEL = "gemini-flash-latest"
+# 'gemini-flash-latest' resolves to Google's current default Flash model.
+# Overridable via GEMINI_MODEL (same var gemini_prompts.py reads) so an
+# exhausted per-model free-tier quota can be dodged.
+DEFAULT_GEMINI_MODEL = "gemini-flash-latest"
+GEMINI_MODEL = os.getenv("GEMINI_MODEL") or DEFAULT_GEMINI_MODEL
 
 _classify_prompt = ChatPromptTemplate.from_template(
     "You are a fast fault classifier for a data pipeline. Given a chain of "
@@ -63,10 +72,12 @@ def build_fault_chain(*rule_result_lists):
 
 
 def _format_chain(rule_chain):
-    lines = [
-        f"- Stage={r['stage']} Rule#{r['rule_id']} ({r['name']}, {r['fault_category']}): {r['details']}"
-        for r in rule_chain
-    ]
+    lines = []
+    for r in rule_chain:
+        r = ai_safe_rule_result(r)
+        lines.append(
+            f"- Stage={r['stage']} Rule#{r['rule_id']} ({r['name']}, {r['fault_category']}): {r['details']}"
+        )
     return "\n".join(lines)
 
 

@@ -10,6 +10,7 @@ import os
 
 import requests
 
+from ai.prompts.ai_input import ai_safe_rule_result
 from ai.prompts.gemini_prompts import NARRATIVE_PROMPT_TEMPLATE
 
 OLLAMA_HOST = os.getenv("OLLAMA_HOST", "http://localhost:11434")
@@ -35,6 +36,7 @@ def generate_fix_narrative(rule_result):
     if rule_result["success"]:
         raise ValueError("generate_fix_narrative expects a failed rule result")
 
+    rule_result = ai_safe_rule_result(rule_result)
     prompt = NARRATIVE_PROMPT_TEMPLATE.format(
         rule_id=rule_result["rule_id"],
         rule_name=rule_result["name"],

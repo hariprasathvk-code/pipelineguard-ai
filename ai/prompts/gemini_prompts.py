@@ -14,13 +14,25 @@ from datetime import date
 
 from dotenv import load_dotenv
 from google import genai
+from google.genai import types
+
+from ai.prompts.ai_input import ai_safe_rule_result
 
 load_dotenv()
 
+# Deterministic decoding, same as groq_prompts.py -- keeps narrative text
+# and self-eval scores stable across runs (the QA activity needs a
+# reproducible >= 4/5, not a score that drifts run to run).
+_GEN_CONFIG = types.GenerateContentConfig(temperature=0)
+
 # The proposal pins "gemini-2.5-flash", but that exact model id is blocked
-# for newly created API keys ("no longer available to new users"). This
-# alias resolves to Google's current default Flash model instead.
-MODEL = "gemini-flash-latest"
+# for newly created API keys ("no longer available to new users").
+# "gemini-flash-latest" aliases Google's current default Flash model, but
+# free-tier quota is per-project-PER-MODEL (20 req/day) and that alias's
+# target is easily exhausted -- set GEMINI_MODEL to a model that still has
+# budget (e.g. gemini-flash-lite-latest). compound_chain.py reads the same var.
+DEFAULT_GEMINI_MODEL = "gemini-flash-latest"
+MODEL = os.getenv("GEMINI_MODEL") or DEFAULT_GEMINI_MODEL
 
 PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 NARRATIVE_LOG_PATH = os.path.join(PROJECT_ROOT, "ai", "narratives", "narrative_log.jsonl")
@@ -72,6 +84,7 @@ def generate_fix_narrative(rule_result):
     if rule_result["success"]:
         raise ValueError("generate_fix_narrative expects a failed rule result")
 
+    rule_result = ai_safe_rule_result(rule_result)
     prompt = NARRATIVE_PROMPT_TEMPLATE.format(
         rule_id=rule_result["rule_id"],
         rule_name=rule_result["name"],
@@ -79,14 +92,18 @@ def generate_fix_narrative(rule_result):
         fault_category=rule_result["fault_category"],
         details=rule_result["details"],
     )
-    response = _get_client().models.generate_content(model=MODEL, contents=prompt)
+    response = _get_client().models.generate_content(
+        model=MODEL, contents=prompt, config=_GEN_CONFIG
+    )
     return response.text.strip()
 
 
 def score_narrative(narrative):
     """Returns (score: int | None, gaps: str)."""
     prompt = SELF_EVAL_PROMPT_TEMPLATE.format(narrative=narrative)
-    response = _get_client().models.generate_content(model=MODEL, contents=prompt)
+    response = _get_client().models.generate_content(
+        model=MODEL, contents=prompt, config=_GEN_CONFIG
+    )
     text = response.text.strip()
 
     score_match = re.search(r"SCORE:\s*(\d)", text)

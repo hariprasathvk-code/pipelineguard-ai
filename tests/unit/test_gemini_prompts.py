@@ -19,7 +19,7 @@ class FakeModels:
     def __init__(self, text):
         self._text = text
 
-    def generate_content(self, model, contents):
+    def generate_content(self, model, contents, config=None):
         return FakeResponse(self._text)
 
 
@@ -73,7 +73,7 @@ class TestGenerateAndScore:
     def test_combines_narrative_and_score(self, monkeypatch):
         responses = iter(["a fix narrative", "SCORE: 4\nGAPS: none"])
         fake_client = FakeClient("")
-        fake_client.models.generate_content = lambda model, contents: FakeResponse(next(responses))
+        fake_client.models.generate_content = lambda model, contents, config=None: FakeResponse(next(responses))
         monkeypatch.setattr(gemini_prompts, "_get_client", lambda: fake_client)
 
         failing_result = {"rule_id": 7, "name": "referential_integrity", "stage": "silver",
