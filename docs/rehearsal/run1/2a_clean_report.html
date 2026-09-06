@@ -1,0 +1,136 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>PipelineGuard AI -- Validation Report</title>
+<style>
+  body { font-family: -apple-system, Segoe UI, Arial, sans-serif; margin: 2rem; color: #1a1a1a; background: #fafafa; }
+  h1 { margin-bottom: 0.2rem; }
+  .meta { color: #555; margin-bottom: 1.5rem; }
+  .summary { display: flex; gap: 1rem; margin-bottom: 2rem; }
+  .summary-card { padding: 1rem 1.5rem; border-radius: 8px; background: white; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+  .summary-card .n { font-size: 2rem; font-weight: 700; }
+  .summary-card.pass .n { color: #1a7f37; }
+  .summary-card.fail .n { color: #cf222e; }
+  table { width: 100%; border-collapse: collapse; background: white; box-shadow: 0 1px 3px rgba(0,0,0,0.1); margin-bottom: 2rem; }
+  th, td { text-align: left; padding: 0.6rem 1rem; border-bottom: 1px solid #eee; font-size: 0.92rem; }
+  th { background: #f0f0f0; text-transform: uppercase; font-size: 0.75rem; letter-spacing: 0.03em; }
+  .badge { display: inline-block; padding: 0.15rem 0.6rem; border-radius: 999px; font-size: 0.8rem; font-weight: 600; }
+  .badge.pass { background: #dafbe1; color: #1a7f37; }
+  .badge.fail { background: #ffebe9; color: #cf222e; }
+  .stage-header { margin-top: 2rem; text-transform: capitalize; }
+  .details { font-family: monospace; font-size: 0.8rem; color: #555; max-width: 500px; overflow-wrap: break-word; }
+</style>
+</head>
+<body>
+<h1>PipelineGuard AI &mdash; Validation Report</h1>
+<div class="meta">Source: data\tests\golden_dataset.csv &nbsp;|&nbsp; Generated: 2026-09-06T20:03:16</div>
+<div class="summary">
+  <div class="summary-card pass"><div class="n">12</div>passed</div>
+  <div class="summary-card fail"><div class="n">0</div>failed</div>
+  <div class="summary-card"><div class="n">12</div>total rules</div>
+</div>
+
+<h2 class="stage-header">bronze layer</h2>
+<table>
+  <tr><th>Rule</th><th>Name</th><th>Fault Category</th><th>Status</th><th>Details</th></tr>
+  <tr>
+  <td>#1</td>
+  <td>null_check</td>
+  <td>data_type_error</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="details"></td>
+</tr>
+  <tr>
+  <td>#2</td>
+  <td>schema_existence</td>
+  <td>schema_mismatch</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="details"></td>
+</tr>
+  <tr>
+  <td>#3</td>
+  <td>type_validation</td>
+  <td>data_type_error</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="details"></td>
+</tr>
+  <tr>
+  <td>#4</td>
+  <td>row_count_threshold</td>
+  <td>lineage_break</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="details"></td>
+</tr>
+  <tr>
+  <td>#5</td>
+  <td>format_check</td>
+  <td>data_type_error</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="details"></td>
+</tr>
+</table>
+
+
+<h2 class="stage-header">silver layer</h2>
+<table>
+  <tr><th>Rule</th><th>Name</th><th>Fault Category</th><th>Status</th><th>Details</th></tr>
+  <tr>
+  <td>#6</td>
+  <td>value_range_check</td>
+  <td>data_type_error</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="details"></td>
+</tr>
+  <tr>
+  <td>#7</td>
+  <td>referential_integrity</td>
+  <td>schema_mismatch</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="details"></td>
+</tr>
+  <tr>
+  <td>#8</td>
+  <td>transformation_correctness</td>
+  <td>schema_mismatch</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="details"></td>
+</tr>
+  <tr>
+  <td>#9</td>
+  <td>duplicate_detection</td>
+  <td>data_type_error</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="details"></td>
+</tr>
+</table>
+
+
+<h2 class="stage-header">gold layer</h2>
+<table>
+  <tr><th>Rule</th><th>Name</th><th>Fault Category</th><th>Status</th><th>Details</th></tr>
+  <tr>
+  <td>#10</td>
+  <td>output_schema_match</td>
+  <td>schema_mismatch</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="details"></td>
+</tr>
+  <tr>
+  <td>#11</td>
+  <td>completeness_check</td>
+  <td>lineage_break</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="details"></td>
+</tr>
+  <tr>
+  <td>#12</td>
+  <td>freshness_check</td>
+  <td>lineage_break</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="details"></td>
+</tr>
+</table>
+
+</body>
+</html>

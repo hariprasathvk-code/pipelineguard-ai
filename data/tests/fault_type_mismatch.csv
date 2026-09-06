@@ -1,0 +1,51 @@
+order_id,customer_id,customer_age,product,category,quantity,unit_price,order_date,region
+300001,104,41,Smartphone,Electronics,1,expensive,2026-07-11,Central
+300002,119,67,Fiction Novel,Books,3,37.63,2026-06-18,South
+300003,90,66,Action Figure,Toys,10,62.4,2026-06-18,South
+300004,33,61,Jeans,Apparel,2,480.71,2026-07-01,West
+300005,75,53,Smartphone,Electronics,1,130.23,2026-06-15,Central
+300006,72,47,T-Shirt,Apparel,10,313.92,2026-06-24,South
+300007,37,18,Tea 250g,Grocery,4,353.94,2026-07-05,Central
+300008,30,31,Yoga Mat,Sports,4,450.51,2026-06-17,East
+300009,65,43,Cooking Oil 1L,Grocery,10,60.96,2026-06-23,West
+300010,59,27,Remote Car,Toys,2,237.52,2026-06-16,West
+300011,137,37,Running Shoes,Sports,9,36.87,2026-06-27,West
+300012,16,57,Running Shoes,Sports,8,27.28,2026-06-14,West
+300013,7,43,Board Game,Toys,4,463.3,2026-07-06,East
+300014,68,48,Cookbook,Books,1,246.53,2026-06-12,North
+300015,131,22,Rice 5kg,Grocery,6,205.23,2026-06-23,North
+300016,16,72,Keyboard,Electronics,9,45.82,2026-06-29,West
+300017,59,66,Rice 5kg,Grocery,2,467.35,2026-06-26,North
+300018,44,67,Puzzle Set,Toys,9,126.21,2026-07-09,South
+300019,3,67,Football,Sports,5,422.68,2026-06-29,East
+300020,139,58,Biography,Books,8,282.31,2026-07-01,South
+300021,86,66,Smartphone,Electronics,2,470.91,2026-06-14,East
+300022,143,66,Children Story,Books,2,371.48,2026-07-01,North
+300023,21,38,Cooking Oil 1L,Grocery,7,237.55,2026-06-28,West
+300024,144,21,Bed Sheet Set,Home,6,302.58,2026-06-26,North
+300025,8,79,Monitor,Electronics,4,308.36,2026-06-28,South
+300026,64,44,Building Blocks,Toys,9,291.39,2026-06-17,East
+300027,9,71,Remote Car,Toys,1,418.88,2026-07-06,South
+300028,3,54,Sugar 1kg,Grocery,1,417.58,2026-06-23,South
+300029,4,22,Self-Help Guide,Books,8,255.96,2026-06-19,West
+300030,37,61,Sneakers,Apparel,2,491.6,2026-06-20,South
+300031,91,67,Monitor,Electronics,1,143.26,2026-06-24,North
+300032,85,50,Blender,Home,1,134.97,2026-06-23,West
+300033,123,76,Sneakers,Apparel,8,386.57,2026-06-29,South
+300034,15,61,Children Story,Books,2,288.96,2026-07-09,Central
+300035,150,19,Cookbook,Books,2,171.1,2026-06-25,North
+300036,54,44,Tea 250g,Grocery,10,464.35,2026-06-28,East
+300037,78,72,Headphones,Electronics,9,409.79,2026-06-19,South
+300038,53,57,Tea 250g,Grocery,5,278.66,2026-07-11,Central
+300039,112,30,Smartphone,Electronics,7,284.69,2026-07-06,Central
+300040,144,60,Fiction Novel,Books,2,332.79,2026-06-18,West
+300041,70,66,Bed Sheet Set,Home,8,307.19,2026-06-22,West
+300042,58,62,Table Lamp,Home,9,174.41,2026-07-08,West
+300043,38,56,Remote Car,Toys,10,430.8,2026-07-10,West
+300044,67,64,Curtains,Home,7,488.05,2026-06-29,East
+300045,6,39,Laptop,Electronics,6,105.62,2026-06-27,South
+300046,83,26,Board Game,Toys,3,345.89,2026-06-18,East
+300047,75,63,Cap,Apparel,3,294.97,2026-07-03,West
+300048,29,53,Curtains,Home,10,378.42,2026-06-18,South
+300049,27,29,Wheat Flour 5kg,Grocery,6,474.42,2026-06-25,East
+300050,73,62,Remote Car,Toys,4,273.63,2026-07-03,South

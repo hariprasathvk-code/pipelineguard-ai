@@ -1,0 +1,85 @@
+run_label,rule_id,rule_name,stage,fault_category,severity,likely_compound,one_line_summary,narrative,narrative_source,self_eval_score,self_eval_gaps,errors
+schema_drift_r1,2,schema_existence,bronze,schema_mismatch,medium,False,Bronze schema validation failed due to missing 'category' column.,"**1. Root cause**
+The Bronze stage data ingestion failed because the incoming schema is missing the expected `category` column. Specifically, the data source only provided `customer_age`, `customer_id`, `order_date`, `order_id`, `product`, `quantity`, `region`, and `unit_price`.
+
+**2. Affected stages**
+All downstream Silver and Gold pipeline stages that rely on the `category` field for filtering, aggregation, or dimensional modeling will fail or produce incorrect results. Any business logic or reporting tables dependent on product categorization are directly impacted.
+
+**3. Exact fix**
+Update the Bronze ingestion ingestion script to handle the missing column by injecting a default null value or a placeholder string for `category` before writing to the lakehouse, such as using `df.withColumn(""category"", lit(None).cast(""string""))`. Alternatively, coordinate with the upstream data producer to ensure the `category` field is included in the source payload.
+
+**4. Prevention strategy**
+Implement schema evolution handling or schema enforcement using a metastore like Delta Lake with `.option(""mergeSchema"", ""true"")` or strict schema validation contracts (e.g., Great Expectations or Deequ) at the ingestion boundary. Set up automated alerts on the data contract validation so upstream schema changes are flagged before reaching the Bronze write operation.",gemini,5,none,
+schema_drift_r1,4,row_count_threshold,bronze,lineage_break,high,False,Bronze stage failed row count threshold with only 5 rows observed against a minimum of 10.,"1. Root cause - what specifically went wrong, in one or two sentences.
+The bronze pipeline stage ingested `data\tests\fault_missing_column.csv`, but an upstream schema or extraction issue resulted in 5 missing rows, yielding only 5 records against the expected minimum of 10. This data truncation directly triggered the row_count_threshold validation rule.
+
+2. Affected stages - which pipeline stage(s) downstream of bronze are impacted.
+The silver and gold pipeline stages are impacted because they rely on complete base datasets for downstream transformations, aggregations, and business logic. Processing incomplete data will propagate inaccuracies into final analytical models and reporting tables.
+
+3. Exact fix - a concrete, specific code-level fix (e.g. a CAST, a rename, a null-handling change).
+Inspect the source file extraction script for `fault_missing_column.csv` to ensure all file chunks or pagination tokens are fully read. Alternatively, update the ingestion reader configuration to properly parse multi-line records or fix filtering predicates that are prematurely dropping rows during the bronze load.
+
+4. Prevention strategy - how to stop this fault from recurring.
+Implement a pre-ingestion file integrity check that validates source file row counts or file sizes against historical baselines before the bronze pipeline triggers. Additionally, add an automated schema and record-count alert in the source system connector to catch truncated extractions at the point of origin.",gemini,2,"The ""exact fix"" section lacks a concrete, specific code-level solution (like a code snippet or configuration change) and instead relies on speculative troubleshooting advice.",
+lineage_break_r1,4,row_count_threshold,bronze,lineage_break,high,False,Bronze stage failed row count threshold with only 3 rows observed against a minimum of 10.,"1. Root cause - The bronze pipeline stage ingested the test file `data\tests\fault_low_row_count.csv`, but only processed 3 out of the expected 10 rows. This lineage break resulted in a severe volume drop that triggered the minimum row count validation threshold.
+
+2. Affected stages - The silver and gold pipeline stages downstream of bronze are impacted because they will run with incomplete source data, leading to inaccurate transformations, downstream aggregations, and corrupted analytical models.
+
+3. Exact fix - Inspect the ingestion script reading `data\tests\fault_low_row_count.csv` and add explicit error handling or correct an overly restrictive file filter, WHERE clause, or LIMIT statement that prematurely truncated the dataset. Ensure the reader processes the entire CSV file without dropping rows during the initial load into the bronze table.
+
+4. Prevention strategy - Implement a pre-ingestion file validator in the landing zone that checks source CSV line counts against a metadata registry before triggering the bronze pipeline. Additionally, configure pipeline alerts to halt execution immediately upon a row-count threshold violation, preventing incomplete data from propagating to the silver layer.",gemini,3,"The narrative correctly identifies the symptom and scope, but the technical fix is speculative (suggesting an arbitrary check for LIMIT statements or WHERE clauses) rather than prescribing a precise code-level correction for the actual root cause.",
+lineage_break_r1,12,freshness_check,gold,lineage_break,medium,False,"Gold stage order_date is 146 days stale, exceeding the 120-day freshness threshold.","1. Root cause
+A record containing an `order_date` of `2026-04-13` was processed on reference date `2026-09-06`, resulting in an age of 146 days. This exceeded the maximum allowed freshness threshold of 120 days.
+
+2. Affected stages
+Downstream gold-layer reporting dashboards, customer analytics aggregations, and downstream machine learning feature stores consuming the orders dataset are impacted.
+
+3. Exact fix
+Filter out or quarantine rows older than the threshold by applying a filtering condition such as `WHERE DATEDIFF(day, order_date, '2026-09-06') <= 120` in the gold transformation logic, or route the violating row to a dead-letter queue.
+
+4. Prevention strategy
+Implement an automated ingestion guardrail or pre-load validation filter in the silver-to-gold transformation layer to automatically quarantine records that violate the 120-day freshness threshold before they reach the gold tier.",gemini,4,"The fix uses a hardcoded reference date ('2026-09-06') instead of a dynamic execution or current date function, which would make it non-reusable for future pipeline runs.",
+type_mismatch_r1,3,type_validation,bronze,data_type_error,high,False,String value 'expensive' found in numeric unit_price column at bronze stage.,"**Root cause**
+The bronze ingestion process encountered a string value ('expensive') in the `unit_price` field at row index 0, where a numeric data type was strictly expected. This occurred because the upstream source system emitted qualitative descriptive text instead of a valid float or integer price.
+
+**Affected stages**
+All downstream silver and gold pipeline stages are impacted, as aggregations, revenue calculations, and type-enforced schema joins on `unit_price` will fail or drop the malformed record.
+
+**Exact fix**
+Implement a defensive type conversion in the bronze-to-silver ingestion layer by wrapping the column in a safe cast operation, such as `CAST(NULLIF(unit_price, 'expensive') AS DECIMAL(10,2))`, to coerce non-numeric string anomalies into nulls rather than crashing the pipeline.
+
+**Prevention strategy**
+Establish strict schema contracts with the upstream data producer to reject non-numeric pricing payloads at the API or file landing boundary before ingestion. Additionally, update the bronze validation rule to route rows containing non-numeric `unit_price` values directly to a quarantine dead-letter table for inspection.",gemini,5,none,
+type_mismatch_r1,6,value_range_check,silver,data_type_error,medium,False,Empty value range definition for unit_price in silver stage.,"**1. Root cause**
+The `unit_price` field in the Silver stage arrived as a string or mixed-data type instead of a numeric type, causing the range check validation to fail. Python or SQL evaluated the comparison operation against an invalid type.
+
+**2. Affected stages**
+Downstream Gold aggregations, fact table loads, and revenue reporting models are impacted because they rely on valid numeric `unit_price` data.
+
+**3. Exact fix**
+Apply an explicit type cast during the Silver stage transformation: `CAST(unit_price AS DECIMAL(18,2))` or `pd.to_numeric(df['unit_price'], errors='coerce')`. Additionally, update the Bronze-to-Silver ingestion script to reject or null out non-numeric entries prior to validation.
+
+**4. Prevention strategy**
+Enforce strict schema contracts at the Bronze-to-Silver boundary using a tool like Great Expectations or Delta Live Tables. Add a pre-validation type-coercion step so that non-compliant strings are caught and quarantined before triggering numeric range checks.",gemini,5,None,
+type_mismatch_r1,8,transformation_correctness,silver,schema_mismatch,low,False,"Single row in silver stage has NaN for total_amount, matching expected NaN, indicating a benign data quality flag rather than a logic error.","**1. Root cause**
+Rule #8 failed during the silver stage because row 34 produced a `NaN` (null) value for `total_amount` instead of the expected null representation, causing a schema validation or type mismatch during the data transformation. This typically happens when an upstream arithmetic operation or string parse on row 34 evaluates to `NaN` rather than a standard database `NULL`.
+
+**2. Affected stages**
+The gold stage and any downstream analytical models or reporting dashboards consuming the `total_amount` metric are impacted. These downstream layers will likely fail schema validation, drop the malformed row, or propagate incorrect NULL/NaN values into business reporting.
+
+**3. Exact fix**
+Update the silver transformation logic to explicitly handle nulls and cast the field using `COALESCE(CAST(total_amount AS DOUBLE), NULL)` before writing to the silver table. This ensures that any `NaN` values resulting from the transformation are properly normalized to standard SQL `NULL` types that match the expected schema.
+
+**4. Prevention strategy**
+Implement strict data quality assertions at the end of the bronze-to-silver ingestion layer that specifically check for `NaN` values in numeric columns like `total_amount`. Additionally, configure your data pipeline orchestration tool to halt and alert immediately when unexpected floating-point `NaN` artifacts appear in required fields.",gemini,4,"The fix could be improved by specifying the exact framework or language (e.g., PySpark, Pandas, or SQL) being used in the silver stage transformation.",
+type_mismatch_r1,11,completeness_check,gold,lineage_break,low,False,Single NaN value detected in total_amount column at index 34.,"1. Root cause
+A `NaN` value was introduced into the `total_amount` column at index position 34, violating the completeness check during the gold pipeline validation. This data anomaly caused exactly one out of the 50 total elements to fail the expected non-null constraint.
+
+2. Affected stages
+Any downstream data consumers, reporting layers, and business intelligence dashboards relying on the gold `total_amount` metric are impacted by this lineage break and will produce inaccurate aggregates. Additionally, any reverse-ETL pipelines syncing this gold table to operational stores will ingest corrupted or incomplete financial data.
+
+3. Exact fix
+Apply a null-handling transformation in the gold transformation logic, such as `.fillna({'total_amount': 0.0})` or a conditional coalesce, to explicitly replace unexpected `NaN` values before the validation gate. Alternatively, filter out the offending row at index 34 using `df.filter(col('total_amount').isNotNull())` if missing amounts are invalid for this dataset.
+
+4. Prevention strategy
+Implement a strict schema enforcement and imputation policy at the silver-to-gold boundary to catch and handle null monetary values proactively. Additionally, add a pre-load expectation or quarantine mechanism in the pipeline to automatically divert rows containing `NaN` in critical financial columns to a dead-letter queue instead of failing the entire gold stage.",gemini,5,none,
