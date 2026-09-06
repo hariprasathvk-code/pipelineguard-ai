@@ -71,6 +71,31 @@ Source → Airflow DAG → DuckDB (Bronze/Silver/Gold)
   responds in 30-75s, a real speed/quality tradeoff but the only one that
   actually meets the "zero visible degradation" demo goal.
 
+
+  # D-08 Demo Rehearsal — 2026-09-06
+
+3 complete run-throughs: clean run + 3 fault scenarios + live pytest.
+Environment: Windows Python 3.10; Airflow 3.3.0 on LocalExecutor (Docker/WSL2).
+
+## Results
+- Clean run (golden_dataset.csv): 12/12 GE rules pass — all 3 runs
+- Fault detection: 8/8 expected rule failures — all 3 runs
+  (schema_drift: R2,R4 | type_mismatch: R3,R6,R8,R11 | lineage_break: R4,R12)
+- pytest unit+integration: 95 passed, 1 warning — all 3 runs
+- Coverage: rules.py 100%, ai_input.py 100%; project 68% raw / ~93% excl. demo scripts
+- e2e (live Gemini/Groq): 6/6 passed — all 3 runs
+- Airflow: clean + fault DAG runs both Success, 3 tasks green
+
+## Known variance (disclosed)
+AI self-eval scores are non-deterministic (Gemini, temp=0):
+run1 [5,2,3,4,5,5,4,5] | run2 [5,4,5,5,4,4,5,4] | run3 [5,3,5,5,5,5,5,3]
+Rule 4 (row_count) and Rule 12 (freshness) swing 2–5. The "every narrative ≥4/5"
+target is not reliably met for table-level rules — see MIDTERM_DOCUMENTATION §7.
+
+run1/, run2/, run3/ = raw terminal logs per step (source for submission screenshots).
+
+
+
 ## Participant
 - Name: Hariprasath Krishnamoorthi
 - ID: P493

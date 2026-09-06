@@ -169,10 +169,17 @@ narrative wrongly called `2026-04-13` a "future date"; it now correctly reads
 *"data age of 143 days, which breached the maximum freshness threshold of 120
 days … backfilled legacy data"*.
 
-## 8. Remaining for Phase 1 close-out
+## 8. Status as of Week 17 (Final Review)
 
-- Power BI Desktop: build the 2 initial views (Schema Health, Error Trends) against `dashboard/exports/gold_sales.csv` and `dashboard/exports/validation_summary.csv`
-- Kaggle dataset decision (swap or document as permanent deviation)
-- Phase 1 demo rehearsal
-- ~~Regenerate `validation_summary.csv` for `schema_drift` / `lineage_break` so the enriched rule-4 `details` flow through the bulk export path.~~ **Done** — both blocks regenerated 2026-09-03; rule 4 and rule 12 `details` now carry expected/actual/shortfall/source_path and days_ago/threshold_days/direction respectively. Narratives verified grounded (0 hallucination hits across all 10 rows).
-- Minor test gap: `rule_12_freshness_check`'s new `direction` branch has no coverage for `"unparseable"` / `"future"` dates (only `"stale"` is exercised by `fault_dataset.csv`). `rules.py` dropped 100% → 98% for this reason.
+- Power BI dashboard: all 4 views complete (Schema Health, Transformation
+  Results, Lineage & Root Cause, Error Trends), verified against real
+  pipeline run data.
+- Kaggle dataset: resolved — `gold_sales_kaggle.csv` (9,994 rows) is the
+  primary evidence source; synthetic data remains available via
+  `data/generate_datasets.py` for reproducible dev/testing.
+- Test suite: 100/100 passing, `rules.py` and `ai_input.py` both at 100%
+  coverage (the rule_4 `source_path` branch — added when `stage1_ingest.py`
+  started threading it through for richer fault narratives — was the last
+  gap, closed with a dedicated test).
+- Remaining: Databricks Free Edition PySpark validation (evidence for the
+  production migration path — not yet run) and the Week 17 demo rehearsal.

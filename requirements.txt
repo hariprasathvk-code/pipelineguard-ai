@@ -20,3 +20,5 @@ python-dotenv==1.2.2
 # Testing
 pytest==9.1.1
 pytest-cov==7.1.0
+
+Databrickspath == /Volumes/workspace/default/pipelineguard/gold_sales_kaggle.csv
